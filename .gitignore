@@ -1,0 +1,80 @@
+# ===== 敏感資料 / 密鑰 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets/
+credentials*.json
+secrets.*
+*.secret
+*token*.json
+# POE 帳號 Session Cookie 等
+*POESESSID*
+cookies.txt
+
+# ===== AI Agent 本機設定與 Session =====
+.claude/
+.codex/
+.gemini/
+.antigravity/
+.cursor/
+.aider*
+CLAUDE.local.md
+GEMINI.local.md
+AGENTS.local.md
+
+# ===== IDE / 作業系統 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 暫存 / Log / Cache =====
+tmp/
+temp/
+*.tmp
+*.bak
+*.log
+logs/
+.cache/
+cache/
+
+# ===== Python =====
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ===== Node.js =====
+node_modules/
+.npm/
+.next/
+.turbo/
+
+# ===== 大型資料（不納入版本控制）=====
+data/raw/large/
+data/**/*.zip
+data/**/*.7z
+data/**/*.tar.gz
+data/**/*.sqlite
+data/**/*.db
+data/**/*.parquet
+assets/**/*.mp4
+assets/**/*.mkv
