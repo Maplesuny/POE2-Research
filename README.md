@@ -48,7 +48,7 @@ POE2-Research/
    | Session 交接 | `templates/session-handoff.md` | `sessions/YYYY/MM/` |
 
 2. 檔名使用小寫英文 + 連字號（kebab-case）。官方更新以版號開頭：`<版號>_<YYYY-MM-DD>_<slug>.md`；其他文件日期前置：`YYYY-MM-DD_<slug>.md`。
-3. 遊戲專有名詞保留英文原名並附中文，例如 `Support Gem（輔助寶石）`。
+3. 遊戲名稱依 [共用查名流程](AGENTS.md#5-來源與引用規則)核對，簡介首次使用「中文（英文）」，括號內英文連到 PoE2DB 英文條目。
 4. 所有研究文件以 YAML Front Matter 標示 `game_version` 與 `status`（定義見 `AGENTS.md`）。
 
 ## 跨 AI Agent 工作流程

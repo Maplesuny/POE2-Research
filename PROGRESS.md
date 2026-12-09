@@ -2,17 +2,22 @@
 
 | 項目 | 內容 |
 |---|---|
-| 最新更新日期 | 2026-12-09 09:45（Asia/Taipei） |
-| 最近一次使用的 AI Agent | Claude Code（Opus 5.5） |
-| 目前遊戲版本 | 尚未查證（見 [VERSION.md](research/official/VERSION.md)） |
+| 最新更新日期 | 2026-12-09 11:10（Asia/Taipei） |
+| 最近一次使用的 AI Agent | Codex（MacBook 桌面版） |
+| 目前遊戲版本 | `0.5.5h`（Early Access），`1.0.0` Patch Notes 已發布，遊戲版本待上線。見 [版本索引](research/official/VERSION.md) |
 
 ## 目前正在進行的研究
 
-- 收集 2024 年起所有官方更新（尚未開始寫文件）。在公司網路抓 poe2wiki.net 被擋，依規則停止；待筆電接續。交接：[sessions/2026/12/2026-12-09_0945_claude-code_official-updates-blocked.md](sessions/2026/12/2026-12-09_0945_claude-code_official-updates-blocked.md)
+- 收集 2024 年起的官方更新。MacBook 已接續 GGG 官方來源，首批資料見 [官方更新歷史索引](research/official/CHANGELOG.md)。已收錄截圖所列各主要版本的官方來源摘要，其他小版、Hotfix 與公告仍待分批回補。
+
+- GGG 舊版 Patch Notes 版區已完成 50 頁盤點，定位 278 篇官方原文，其中 21 篇已寫成摘要，257 篇仍待摘要。另有開服 FAQ 和 1.0.0 新論壇正文。見 [來源索引](research/official/SOURCE-INDEX.md)。
 
 ## 最近完成的事項
 
+- 2026-12-09：擴寫 [1.0.0 官方摘要](research/official/patch-notes/1.0.0_2026-12-08_full-release.md)，連結技能、職業、裝備及終局四份前後對照。回補 0.1.0e、0.1.1、0.2.0／0.2.1、0.3.0／0.3.1、0.4.0 及 0.5.0–0.5.5 的代表性差異。見 [版本比較入口](research/official/CHANGELOG.md#前後對照入口)。
 - 2026-12-09：專案初始化——建立目錄架構、共用規則（`AGENTS.md`）、各 Agent 入口檔、模板、`.gitignore`。交接紀錄：[sessions/2026/12/2026-12-09_0926_claude-code_project-init.md](sessions/2026/12/2026-12-09_0926_claude-code_project-init.md)
+- 2026-12-09：Mac 工作區已接上 `origin/main`，核對並保留 [ChatGPT 規劃交接原文](sessions/chatgpt-initial-planning.md)，更新主要裝置與 Agent 分工。
+- 2026-12-09：完成 [Mac PoB 可行性調查](reports/2026-12-09_pob-mac-feasibility.md)，並用合成樣本驗證在 Mac 上可離線還原與讀取分享碼格式的 XML。
 
 ## 正在開發的工具
 
@@ -20,9 +25,10 @@
 
 ## 尚未解決的問題
 
-- 目前 POE2 正式版本、最近 Hotfix 尚未從官方來源查證。
+- `1.0.0` [官方版本內容](research/official/patch-notes/1.0.0_2026-12-08_full-release.md) 已收錄，實際上線仍待確認。
+- MacBook 尚待實測 PoB、實際匯出的分享碼與 Headless 計算。家用 Windows 端的既有研究尚未遷移。
 
 ## 建議下一步
 
-1. 在筆電（可上網）從 GGG 官方論壇 Patch Notes 版區建立完整版本清單，查證目前版本並填寫 `research/official/VERSION.md`。
-2. 依 `TODO.md` P0 逐版收錄 2024 年起的官方更新（檔名以版號開頭），並更新 `CHANGELOG.md`。
+1. 依 [待辦](TODO.md) P0 從 GGG 官方來源分批補齊歷史紀錄，並查證 `1.0.0` 正式上線狀態。
+2. 從家用 Windows 整理一份可分享的 POE2 Build 及其 PoB 版本，作為 Mac 解碼與日後 Headless 對照的樣本。
