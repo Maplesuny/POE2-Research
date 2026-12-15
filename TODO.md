@@ -34,3 +34,5 @@
 - [x] 從 GGG 官方來源核對現行版本及最新已收錄的 Hotfix、Restart 和 `1.0.0` 預告，更新 [版本索引](research/official/VERSION.md)（完成：2026-12-09，Codex）
 - [x] 從 GGG 新社群網站核對並收錄 [1.0.0 Patch Notes](research/official/patch-notes/1.0.0_2026-12-08_full-release.md)（完成：2026-12-09，Codex）
 - [x] 擴寫 1.0.0 官方摘要及四份逐項對照，並回補搶先體驗主要版次與數字小版的代表性比較（完成：2026-12-09，Codex；相關：[版本比較入口](research/official/CHANGELOG.md#前後對照入口)）
+
+- [ ] 用實際底材驗證 1.0 預兆和褻瀆的候選詞，記錄成本（新增：2026-12-15；相關：[製裝流程](research/analysis/crafting/1.0.0_crafting-workflows.md)）

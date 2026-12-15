@@ -32,3 +32,5 @@
 
 1. 依 [待辦](TODO.md) P0 從 GGG 官方來源分批補齊歷史紀錄，並查證 `1.0.0` 正式上線狀態。
 2. 從家用 Windows 整理一份可分享的 POE2 Build 及其 PoB 版本，作為 Mac 解碼與日後 Headless 對照的樣本。
+
+- 製裝案例、工藝流程與通貨速查已收錄於 [製裝研究](research/analysis/crafting/1.0.0_crafting-research.md)。（2026-12-15）
