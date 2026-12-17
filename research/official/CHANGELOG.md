@@ -5,6 +5,9 @@
 
 | 官方發布日期 | 遊戲版本 | 類型 | 發布狀態 | 文件 | 官方來源 |
 |---|---|---|---|---|---|
+| 2026-12-17 | 1.0.0c | hotfix | 已發布 | [1.0.0c Hotfix 3](hotfixes/1.0.0c_2026-12-17_hotfix-3.md) | [GGG 公告](https://pathofexile2.com/community/post/13854) |
+| 2026-12-17 | 1.0.0c | hotfix | 已發布 | [1.0.0c Hotfix 2](hotfixes/1.0.0c_2026-12-17_hotfix-2.md) | [GGG 公告](https://pathofexile2.com/community/post/13417) |
+| 2026-12-17 | 1.0.0c | hotfix | 已發布 | [1.0.0c Hotfix](hotfixes/1.0.0c_2026-12-17_hotfix-1.md) | [GGG 公告](https://pathofexile2.com/community/post/13080) |
 | 2026-12-17 | 1.0.0c | patch-notes | 已發布，生效待核對 | [1.0.0c 更新摘要](patch-notes/1.0.0c_2026-12-17_patch-notes.md) | [GGG 公告](https://pathofexile2.com/jp/community/post/12865) |
 | 2026-12-08 | 1.0.0 | patch-notes | 已發布，待上線 | [Full Release Patch Notes](patch-notes/1.0.0_2026-12-08_full-release.md) | [GGG 正文](https://pathofexile2.com/community/post/683) |
 | 2026-12-08 | 1.0.0 | announcement | 預告 | [Full Release Patch Notes 轉址公告](announcements/1.0.0_2026-12-08_full-release-patch-notes.md) | [GGG 原文](https://www.pathofexile.com/forum/view-thread/4023062) |
