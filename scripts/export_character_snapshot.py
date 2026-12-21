@@ -9,6 +9,7 @@ import argparse
 import datetime as dt
 import json
 import re
+import shutil
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -240,7 +241,7 @@ def markdown(snapshot, json_name):
     lines += ['', '## 結論與限制', '', '- PoB 數值屬模型計算，尚未以遊戲面板或實戰核驗。劇情永久獎勵設定可能有缺漏，尤其是精魂與抗性。',
               f'- 官方技能與 PoB 差異：{", ".join(snapshot["limitations"]["missing_pob_skills"]) or "無"}。',
               '- 輔助寶石差異以及角色計算設定、武器組旗標、珠寶位置與天賦覆寫詳見 JSON。',
-              '- 原始 PoB XML 及官方角色原始 JSON 已保存在本機歷史備份。', '', '## 結構化資料', '', f'[完整角色快照 JSON]({json_name})', '']
+              '- 原始 PoB XML 及官方角色原始 JSON 已保存在本機歷史備份。', '', '## 結構化資料', '', f'[完整角色快照 JSON]({json_name})', '', f'[原始 PoB XML]({Path(json_name).with_suffix(".xml")})（可直接以 PoB 開啟）', '']
     return '\n'.join(lines)
 
 
@@ -254,17 +255,22 @@ def main():
     if args.captured_at.utcoffset() != dt.timedelta(hours=8):
         parser.error('captured-at must be in Asia/Taipei (+08:00)')
     character = json.loads(args.api.read_text(encoding='utf-8-sig'))['character']
+    xml_text = args.xml.read_text(encoding='utf-8-sig')
+    if re.search(r'(?i)poesessid|access[_-]?token|refresh[_-]?token|password|api[_-]?key|authorization|cookie', xml_text):
+        parser.error('Potential credential marker in XML; inspect the source before syncing')
     snapshot = make_snapshot(character, ET.parse(args.xml).getroot(),
                              args.tree.read_text(encoding='utf-8-sig'), args.captured_at, args.pob_version)
     stem = args.captured_at.strftime('%Y-%m-%d_%H%M%S') + f'_Lv{character["level"]}'
     args.output_dir.mkdir(parents=True, exist_ok=True)
     json_path = args.output_dir / (stem + '.json')
     md_path = args.output_dir / (stem + '.md')
-    if json_path.exists() or md_path.exists():
+    xml_path = args.output_dir / (stem + '.xml')
+    if any(path.exists() for path in (json_path, md_path, xml_path)):
         parser.error('snapshot already exists')
     json_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     md_path.write_text(markdown(snapshot, json_path.name), encoding='utf-8')
-    print(json_path, md_path, sep='\n')
+    shutil.copyfile(args.xml, xml_path)
+    print(json_path, md_path, xml_path, sep='\n')
 
 
 if __name__ == '__main__':
