@@ -14,6 +14,7 @@
 
 ## 最近完成的事項
 
+- 2026-12-21：完成 Nicksunny 首份即時角色快照（Lv67），記錄裝備、武器 DPS、技能、天賦與 PoB 計算差異。見 [每日角色快照](research/experiments/character-snapshots/Nicksunny/README.md)。
 - 2026-12-09：擴寫 [1.0.0 官方摘要](research/official/patch-notes/1.0.0_2026-12-08_full-release.md)，連結技能、職業、裝備及終局四份前後對照。回補 0.1.0e、0.1.1、0.2.0／0.2.1、0.3.0／0.3.1、0.4.0 及 0.5.0–0.5.5 的代表性差異。見 [版本比較入口](research/official/CHANGELOG.md#前後對照入口)。
 - 2026-12-09：專案初始化——建立目錄架構、共用規則（`AGENTS.md`）、各 Agent 入口檔、模板、`.gitignore`。交接紀錄：[sessions/2026/12/2026-12-09_0926_claude-code_project-init.md](sessions/2026/12/2026-12-09_0926_claude-code_project-init.md)
 - 2026-12-09：Mac 工作區已接上 `origin/main`，核對並保留 [ChatGPT 規劃交接原文](sessions/chatgpt-initial-planning.md)，更新主要裝置與 Agent 分工。

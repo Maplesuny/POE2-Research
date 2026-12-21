@@ -1,0 +1,7155 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-21T10:42:29+08:00",
+  "character": {
+    "name": "Nicksunny",
+    "level": 67,
+    "class": "Ranger",
+    "ascendancy": "Pathfinder",
+    "league": "Conquerors of Wraeclast",
+    "game_version": "1.0.0c"
+  },
+  "pob": {
+    "version": "0.25.0",
+    "tree_version": "1_0",
+    "main_skill": "Poisonburst Arrow",
+    "weapon_set": "1",
+    "stats": {
+      "AverageDamage": 2902.4597814891,
+      "AverageBurstDamage": 2902.4597814891,
+      "Speed": 1.708,
+      "PreEffectiveCritChance": 5.0,
+      "CritChance": 5.0,
+      "CritMultiplier": 2.0,
+      "HitChance": 100.0,
+      "TotalDPS": 4957.4013067834,
+      "TotalDot": 0.0,
+      "WithBleedDPS": 4957.4013067834,
+      "WithIgniteDPS": 4957.4013067834,
+      "PoisonDPS": 7140.767821609,
+      "WithPoisonDPS": 12098.169128392,
+      "TotalDotDPS": 7140.767821609,
+      "CullingDPS": 0.0,
+      "ReservationDPS": 0.0,
+      "CombinedDPS": 12098.169128392,
+      "ManaCost": 38.0,
+      "ManaPercentCost": 0.0,
+      "ManaPerSecondCost": 64.904,
+      "ManaPercentPerSecondCost": 0.0,
+      "LifeCost": 0.0,
+      "LifePercentCost": 0.0,
+      "LifePerSecondCost": 0.0,
+      "LifePercentPerSecondCost": 0.0,
+      "ESCost": 0.0,
+      "ESPerSecondCost": 0.0,
+      "ESPercentPerSecondCost": 0.0,
+      "WardCost": 0.0,
+      "WardPercentCost": 0.0,
+      "WardPerSecondCost": 0.0,
+      "RageCost": 0.0,
+      "SoulCost": 0.0,
+      "Str": 47.0,
+      "ReqStr": 45.0,
+      "Dex": 174.0,
+      "ReqDex": 103.0,
+      "Int": 68.0,
+      "ReqInt": 41.0,
+      "Devotion": 0.0,
+      "Tribute": 0.0,
+      "TotalEHP": 3820.1760016083,
+      "PhysicalMaximumHitTaken": 2223.0,
+      "LightningMaximumHitTaken": 4324.0,
+      "FireMaximumHitTaken": 3940.0,
+      "ColdMaximumHitTaken": 5806.0,
+      "ChaosMaximumHitTaken": 2069.0,
+      "MainHandAccuracy": 2029.0,
+      "Darkness": 0.0,
+      "ReservedDarkness": 0.0,
+      "Spirit": 50.0,
+      "SpiritUnreserved": -10.0,
+      "SpiritUnreservedPercent": -20.0,
+      "Life": 1575.0,
+      "Spec:LifeInc": 0.0,
+      "LifeUnreserved": 1575.0,
+      "LifeRecoverable": 1575.0,
+      "LifeUnreservedPercent": 100.0,
+      "LifeRegenRecovery": 0.0,
+      "LifeLeechGainRate": 0.0,
+      "LifeLeechAmountTotal": 0.0,
+      "LifeLeechDuration": 1.0,
+      "Mana": 434.0,
+      "Spec:ManaInc": 0.0,
+      "ManaUnreserved": 434.0,
+      "ManaUnreservedPercent": 100.0,
+      "ManaRegenRecovery": 17.4,
+      "ManaLeechGainRate": 12.24302518438,
+      "ManaLeechAmountTotal": 12.24302518438,
+      "ManaLeechDuration": 1.0,
+      "EnergyShield": 533.0,
+      "EnergyShieldRecoveryCap": 533.0,
+      "Spec:EnergyShieldInc": 0.0,
+      "EnergyShieldRegenRecovery": 0.0,
+      "EnergyShieldLeechGainRate": 0.0,
+      "EnergyShieldLeechAmountTotal": 0.0,
+      "EnergyShieldLeechDuration": 1.0,
+      "Ward": 0.0,
+      "WardRegenRecovery": 0.0,
+      "RageRegenRecovery": 0.0,
+      "Evasion": 1848.0,
+      "Spec:EvasionInc": 65.0,
+      "EvadeChance": 17.0,
+      "MeleeEvadeChance": 17.0,
+      "ProjectileEvadeChance": 17.0,
+      "SpellEvadeChance": 17.0,
+      "SpellProjectileEvadeChance": 17.0,
+      "DeflectionRating": 0.0,
+      "DeflectChance": 0.0,
+      "Armour": 1220.0,
+      "Spec:ArmourInc": 0.0,
+      "PhysicalDamageReduction": 11.0,
+      "EffectiveBlockChance": 0.0,
+      "EffectiveSpellBlockChance": 0.0,
+      "AttackDodgeChance": 0.0,
+      "SpellDodgeChance": 0.0,
+      "EffectiveSpellSuppressionChance": 0.0,
+      "FireResist": 48.0,
+      "FireResistOverCap": 0.0,
+      "ColdResist": 66.0,
+      "ColdResistOverCap": 0.0,
+      "LightningResist": 53.0,
+      "LightningResistOverCap": 0.0,
+      "ChaosResist": 11.0,
+      "ChaosResistOverCap": 0.0,
+      "EffectiveMovementSpeedMod": 1.277,
+      "MovementSpeedWhileUsingSkill": 0.74066,
+      "PresenceRadiusMetres": 4.0,
+      "FullDPS": 0.0,
+      "FullDotDPS": 0.0,
+      "PowerCharges": 0.0,
+      "PowerChargesMax": 3.0,
+      "FrenzyCharges": 0.0,
+      "FrenzyChargesMax": 3.0,
+      "EnduranceCharges": 0.0,
+      "EnduranceChargesMax": 3.0
+    },
+    "configuration": [
+      {
+        "boolean": "false",
+        "name": "questAct 1ClearfellBeira"
+      },
+      {
+        "boolean": "false",
+        "name": "questAct 1FreythornKing In The Mists"
+      },
+      {
+        "boolean": "false",
+        "name": "questAct 1Ogham ManorCandlemass"
+      },
+      {
+        "boolean": "false",
+        "name": "questAct 2Spires of DesharSisters of Garukhan Shrine"
+      },
+      {
+        "boolean": "false",
+        "name": "questAct 3Azak BogIgnagduk"
+      },
+      {
+        "boolean": "false",
+        "name": "questAct 3Jiquani's MachinariumBlackjaw"
+      },
+      {
+        "boolean": "false",
+        "name": "questAct 4Eye of HinekoraSilent Hall"
+      },
+      {
+        "boolean": "false",
+        "name": "questInterlude 2Khari CrossingMolten Shrine"
+      },
+      {
+        "boolean": "false",
+        "name": "questInterlude 3Kriar VillageLythara"
+      },
+      {
+        "name": "ChillStacks",
+        "number": "1"
+      },
+      {
+        "name": "ScorchStacks",
+        "number": "1"
+      },
+      {
+        "name": "ShockStacks",
+        "number": "1"
+      },
+      {
+        "name": "conditionCorruptingCryStages",
+        "number": "10"
+      },
+      {
+        "name": "configBossFaceBroken",
+        "number": "63"
+      },
+      {
+        "name": "demonFormStacks",
+        "number": "10"
+      },
+      {
+        "name": "enemyArmour",
+        "number": "8063"
+      },
+      {
+        "name": "enemyChaosDamage",
+        "number": "386"
+      },
+      {
+        "name": "enemyChaosResist",
+        "number": "0"
+      },
+      {
+        "name": "enemyColdDamage",
+        "number": "965"
+      },
+      {
+        "name": "enemyColdPen",
+        "number": "3"
+      },
+      {
+        "name": "enemyColdResist",
+        "number": "50"
+      },
+      {
+        "name": "enemyCritChance",
+        "number": "5"
+      },
+      {
+        "name": "enemyCritDamage",
+        "number": "30"
+      },
+      {
+        "name": "enemyCriticalWeaknessStacks",
+        "number": "10"
+      },
+      {
+        "name": "enemyDamageRollRange",
+        "number": "70"
+      },
+      {
+        "name": "enemyDistance",
+        "number": "20"
+      },
+      {
+        "name": "enemyEvasion",
+        "number": "1175"
+      },
+      {
+        "name": "enemyFireDamage",
+        "number": "965"
+      },
+      {
+        "name": "enemyFirePen",
+        "number": "3"
+      },
+      {
+        "name": "enemyFireResist",
+        "number": "50"
+      },
+      {
+        "name": "enemyLevel",
+        "number": "82"
+      },
+      {
+        "name": "enemyLightningDamage",
+        "number": "965"
+      },
+      {
+        "name": "enemyLightningPen",
+        "number": "3"
+      },
+      {
+        "name": "enemyLightningResist",
+        "number": "50"
+      },
+      {
+        "name": "enemyPhysicalDamage",
+        "number": "965"
+      },
+      {
+        "name": "enemySpeed",
+        "number": "700"
+      },
+      {
+        "name": "monsterPower",
+        "number": "20"
+      },
+      {
+        "name": "multiplierCurrentEnergyShield",
+        "number": "100"
+      },
+      {
+        "name": "multiplierDifferentAmmoFired",
+        "number": "1"
+      },
+      {
+        "name": "multiplierDifferentGrenadeFired",
+        "number": "1"
+      },
+      {
+        "name": "multiplierStunnedRecently",
+        "number": "1"
+      },
+      {
+        "name": "multiplierWarcryUsedRecently",
+        "number": "1"
+      },
+      {
+        "name": "multiplierWitheredStackCountSelf",
+        "number": "10"
+      },
+      {
+        "name": "sigilOfPowerStages",
+        "number": "1"
+      }
+    ],
+    "skill_groups": [
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "1",
+        "mainActiveSkillCalcs": "1",
+        "set1": "true",
+        "set2": "true",
+        "set3": "true",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemWindDancer",
+            "level": "14",
+            "nameSpec": "Wind Dancer",
+            "quality": "0",
+            "skillId": "WindDancerPlayer",
+            "variantId": "WindDancer"
+          }
+        ]
+      },
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "1",
+        "mainActiveSkillCalcs": "nil",
+        "set1": "true",
+        "set2": "true",
+        "set3": "true",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
+            "level": "14",
+            "nameSpec": "Herald of Plague",
+            "quality": "0",
+            "skillId": "HeraldOfPlaguePlayer",
+            "variantId": "HeraldOfPlague"
+          },
+          {
+            "corruptLevel": "nil",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gems/SupportGemChaosMastery",
+            "level": "1",
+            "nameSpec": "Chaos Mastery",
+            "quality": "0",
+            "skillId": "SupportChaosMasteryPlayer",
+            "variantId": "ChaosMasterySupport"
+          }
+        ]
+      },
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "1",
+        "mainActiveSkillCalcs": "nil",
+        "set1": "true",
+        "set2": "true",
+        "set3": "true",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemToxicGrowth",
+            "level": "14",
+            "nameSpec": "Toxic Growth",
+            "quality": "0",
+            "skillId": "ToxicGrowthPlayer",
+            "variantId": "ToxicGrowth"
+          }
+        ]
+      },
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "1",
+        "mainActiveSkillCalcs": "nil",
+        "set1": "true",
+        "set2": "true",
+        "set3": "true",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemPoisonBurstArrow",
+            "level": "14",
+            "nameSpec": "Poisonburst Arrow",
+            "quality": "0",
+            "skillId": "PoisonBurstArrowPlayer",
+            "variantId": "PoisonBurstArrow"
+          }
+        ]
+      },
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "1",
+        "mainActiveSkillCalcs": "nil",
+        "set1": "true",
+        "set2": "true",
+        "set3": "true",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemVineArrow",
+            "level": "14",
+            "nameSpec": "Vine Arrow",
+            "quality": "0",
+            "skillId": "VineArrowPlayer",
+            "variantId": "VineArrow"
+          }
+        ]
+      },
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "1",
+        "mainActiveSkillCalcs": "nil",
+        "set1": "true",
+        "set2": "true",
+        "set3": "true",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemGasArrow",
+            "level": "14",
+            "nameSpec": "Gas Arrow",
+            "quality": "0",
+            "skillId": "GasArrowPlayer",
+            "variantId": "GasArrow"
+          },
+          {
+            "corruptLevel": "nil",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SupportGemDomainTwo",
+            "level": "1",
+            "nameSpec": "Persistent Ground II",
+            "quality": "0",
+            "skillId": "SupportPersistentGroundPlayerTwo",
+            "variantId": "PersistentGroundSupportTwo"
+          },
+          {
+            "corruptLevel": "nil",
+            "corrupted": "nil",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+            "level": "1",
+            "nameSpec": "Deadly Poison II",
+            "quality": "0",
+            "skillId": "SupportDeadlyPoisonPlayerTwo",
+            "variantId": "DeadlyPoisonSupportTwo"
+          }
+        ]
+      },
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "1",
+        "mainActiveSkillCalcs": "nil",
+        "set1": "true",
+        "set2": "false",
+        "set3": "false",
+        "slot": "Weapon 1",
+        "source": "Default Attack",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "false",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemPlayerDefaultBow",
+            "level": "16",
+            "nameSpec": "Bow Shot",
+            "quality": "0",
+            "skillId": "MeleeBowPlayer",
+            "variantId": "PlayerDefaultBow"
+          }
+        ]
+      },
+      {
+        "enabled": "true",
+        "includeInFullDPS": "nil",
+        "label": "",
+        "mainActiveSkill": "nil",
+        "mainActiveSkillCalcs": "nil",
+        "set1": "false",
+        "set2": "true",
+        "set3": "false",
+        "slot": "Weapon 1 Swap",
+        "source": "Default Attack",
+        "gems": [
+          {
+            "corruptLevel": "0",
+            "corrupted": "false",
+            "count": "1",
+            "enableGlobal1": "true",
+            "enableGlobal2": "true",
+            "enabled": "true",
+            "gemId": "Metadata/Items/Gem/SkillGemPlayerDefaultBow",
+            "level": "16",
+            "nameSpec": "Bow Shot",
+            "quality": "0",
+            "skillId": "MeleeBowPlayer",
+            "variantId": "PlayerDefaultBow"
+          }
+        ]
+      }
+    ]
+  },
+  "equipment": [
+    {
+      "name": "Victory Glance",
+      "typeLine": "Tribal Mask",
+      "baseType": "Tribal Mask",
+      "rarity": "Rare",
+      "ilvl": 47,
+      "identified": true,
+      "properties": [
+        {
+          "name": "Helmet",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "[Evasion|Evasion Rating]",
+          "values": [
+            [
+              "145",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 17
+        },
+        {
+          "name": "[EnergyShield|Energy Shield]",
+          "values": [
+            [
+              "50",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 18
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "33",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "27",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        },
+        {
+          "name": "[Intelligence|Int]",
+          "values": [
+            [
+              "27",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 65
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "rune"
+        }
+      ],
+      "inventoryId": "Helm",
+      "x": 0,
+      "y": 0,
+      "explicitMods": [
+        {
+          "description": "67% increased [Evasion] and [EnergyShield|Energy Shield]"
+        },
+        {
+          "description": "+16 to [Accuracy|Accuracy] Rating"
+        },
+        {
+          "description": "+101 to maximum Life"
+        },
+        {
+          "description": "+11% to [Resistances|Chaos Resistance]"
+        },
+        {
+          "description": "5% increased [LightRadius|Light Radius]"
+        }
+      ],
+      "runeMods": [
+        "+14% to [Resistances|Fire Resistance]",
+        "[ShamanOnlyMods|Bonded]: +20 to maximum Life",
+        "[ShamanOnlyMods|Bonded]: +20 to maximum Mana"
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "IncreasedLife5",
+            "stats": {
+              "base_maximum_life": 77
+            }
+          },
+          {
+            "definition": "LocalIncreasedEvasionAndEnergyShield2",
+            "stats": {
+              "local_evasion_and_energy_shield_+%": 41
+            }
+          },
+          {
+            "definition": "LocalIncreasedEvasionAndEnergyShieldAndLife3",
+            "stats": {
+              "local_evasion_and_energy_shield_+%": 26,
+              "base_maximum_life": 24
+            }
+          },
+          {
+            "definition": "LightRadiusAndAccuracy1",
+            "stats": {
+              "light_radius_+%": 5,
+              "accuracy_rating": 16
+            }
+          },
+          {
+            "definition": "ChaosResist2",
+            "stats": {
+              "base_chaos_damage_resistance_%": 11
+            }
+          }
+        ]
+      },
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Desert Rune",
+          "baseType": "Desert Rune",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "15",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 0,
+          "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "[MartialWeapon|Martial Weapon]: Adds 7 to 11 [Fire|Fire] Damage"
+            },
+            {
+              "description": "Wand or Staff: [Gain] 14% of Damage as Extra [Fire] Damage"
+            },
+            {
+              "description": "Armour: +14% to [Resistances|Fire Resistance]"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "[MartialWeapon|Martial Weapon]: 30% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+            "Wand or Staff: 30% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]",
+            "Armour:",
+            "+20 to maximum Life",
+            "+20 to maximum Mana"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    },
+    {
+      "name": "Morior Invictus",
+      "typeLine": "Grand Regalia",
+      "baseType": "Grand Regalia",
+      "rarity": "Unique",
+      "ilvl": 84,
+      "identified": true,
+      "corrupted": true,
+      "properties": [
+        {
+          "name": "Body Armour",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "[Quality]",
+          "values": [
+            [
+              "+20%",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 6
+        },
+        {
+          "name": "[Armour]",
+          "values": [
+            [
+              "1055",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 16
+        },
+        {
+          "name": "[Evasion|Evasion Rating]",
+          "values": [
+            [
+              "956",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 17
+        },
+        {
+          "name": "[EnergyShield|Energy Shield]",
+          "values": [
+            [
+              "290",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 18
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "65",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Strength|Str]",
+          "values": [
+            [
+              "41",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 63
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "41",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        },
+        {
+          "name": "[Intelligence|Int]",
+          "values": [
+            [
+              "41",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 65
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "rune"
+        },
+        {
+          "group": 1,
+          "type": "rune"
+        },
+        {
+          "group": 2,
+          "type": "rune"
+        },
+        {
+          "group": 3,
+          "type": "rune"
+        },
+        {
+          "group": 4,
+          "type": "rune"
+        }
+      ],
+      "inventoryId": "BodyArmour",
+      "x": 0,
+      "y": 0,
+      "flavourText": [
+        "The Unblinking Eye did not cower and wail.\r",
+        "They stood against the end."
+      ],
+      "explicitMods": [
+        {
+          "description": "311% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]"
+        },
+        {
+          "description": "+10 to [Spirit|Spirit] per Socket filled"
+        },
+        {
+          "description": "+52 to maximum Life per Socket filled"
+        },
+        {
+          "description": "+9% to all [Resistances|Elemental Resistances] per Socket filled"
+        }
+      ],
+      "runeMods": [
+        "72% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]",
+        "50% reduced [BuffEffect|effect] of [Curse|Curses] on you",
+        "[ShamanOnlyMods|Bonded]: +80 to maximum Life",
+        "[ShamanOnlyMods|Bonded]: +80 to maximum Mana",
+        "[ShamanOnlyMods|Bonded]: 8% increased [Curse] [BuffMagnitude|Magnitudes]"
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "UniqueLocalArmourAndEvasionAndEnergyShield1",
+            "stats": {
+              "local_armour_and_evasion_and_energy_shield_+%": 311
+            }
+          },
+          {
+            "definition": "UniqueBaseLifePerSocketable1",
+            "stats": {
+              "local_base_maximum_life_+_per_rune_or_soul_core": 52
+            }
+          },
+          {
+            "definition": "UniqueSpiritPerSocketable1",
+            "stats": {
+              "local_spirit_+_per_rune_or_soul_core": 10
+            }
+          },
+          {
+            "definition": "UniqueAllResistancesPerSocketable1",
+            "stats": {
+              "local_resist_all_elements_+%_per_rune_or_soul_core": 9
+            }
+          }
+        ]
+      },
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Greater Iron Rune",
+          "baseType": "Greater Iron Rune",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "30",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 0,
+          "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "[MartialWeapon|Martial Weapon]: 18% increased [Physical] Damage"
+            },
+            {
+              "description": "Wand or Staff: 50% increased [Spell] Damage"
+            },
+            {
+              "description": "Armour: 18% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "[MartialWeapon|Martial Weapon]: 20% increased effect of [ArmourBreak|Fully Broken Armour]",
+            "Wand or Staff: 15% increased [Immobilised|Immobilisation] Buildup",
+            "Armour:",
+            "+20 to maximum Life",
+            "+20 to maximum Mana"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Greater Iron Rune",
+          "baseType": "Greater Iron Rune",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "30",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 1,
+          "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "[MartialWeapon|Martial Weapon]: 18% increased [Physical] Damage"
+            },
+            {
+              "description": "Wand or Staff: 50% increased [Spell] Damage"
+            },
+            {
+              "description": "Armour: 18% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "[MartialWeapon|Martial Weapon]: 20% increased effect of [ArmourBreak|Fully Broken Armour]",
+            "Wand or Staff: 15% increased [Immobilised|Immobilisation] Buildup",
+            "Armour:",
+            "+20 to maximum Life",
+            "+20 to maximum Mana"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Greater Iron Rune",
+          "baseType": "Greater Iron Rune",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "30",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 2,
+          "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "[MartialWeapon|Martial Weapon]: 18% increased [Physical] Damage"
+            },
+            {
+              "description": "Wand or Staff: 50% increased [Spell] Damage"
+            },
+            {
+              "description": "Armour: 18% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "[MartialWeapon|Martial Weapon]: 20% increased effect of [ArmourBreak|Fully Broken Armour]",
+            "Wand or Staff: 15% increased [Immobilised|Immobilisation] Buildup",
+            "Armour:",
+            "+20 to maximum Life",
+            "+20 to maximum Mana"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Greater Iron Rune",
+          "baseType": "Greater Iron Rune",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "30",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 3,
+          "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "[MartialWeapon|Martial Weapon]: 18% increased [Physical] Damage"
+            },
+            {
+              "description": "Wand or Staff: 50% increased [Spell] Damage"
+            },
+            {
+              "description": "Armour: 18% increased [Armour|Armour], [Evasion|Evasion] and [EnergyShield|Energy Shield]"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "[MartialWeapon|Martial Weapon]: 20% increased effect of [ArmourBreak|Fully Broken Armour]",
+            "Wand or Staff: 15% increased [Immobilised|Immobilisation] Buildup",
+            "Armour:",
+            "+20 to maximum Life",
+            "+20 to maximum Mana"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Craiceann's Rune of Warding",
+          "baseType": "Craiceann's Rune of Warding",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "Limited to",
+              "values": [
+                [
+                  "1",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "50",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 4,
+          "descrText": "Place into an empty [Augment] Socket in a Body Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "Body Armours: 50% reduced [BuffEffect|effect] of [Curse|Curses] on you"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "Body Armours: 8% increased [Curse] [BuffMagnitude|Magnitudes]"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    },
+    {
+      "name": "Corpse Quill",
+      "typeLine": "Toxic Quiver",
+      "baseType": "Toxic Quiver",
+      "rarity": "Rare",
+      "ilvl": 82,
+      "identified": true,
+      "fractured": true,
+      "forgemarked": true,
+      "properties": [
+        {
+          "name": "[Quiver]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "64",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Offhand",
+      "x": 0,
+      "y": 0,
+      "descrText": "Can only be equipped if you are wielding a Bow.",
+      "implicitMods": [
+        {
+          "description": "20% increased [BuffMagnitude|Magnitude] of [Poison] you inflict"
+        }
+      ],
+      "explicitMods": [
+        {
+          "description": "Gain 32 Life per enemy killed",
+          "flags": {
+            "fractured": true,
+            "forgemarked": true
+          }
+        },
+        {
+          "description": "Adds 12 to 18 [Cold] damage to [Attack|Attacks]"
+        },
+        {
+          "description": "45% increased Damage with Bow Skills"
+        },
+        {
+          "description": "+169 to [Accuracy|Accuracy] Rating"
+        },
+        {
+          "description": "+1 to Level of all [Projectile] Skills"
+        },
+        {
+          "description": "+26 to [Dexterity|Dexterity]"
+        }
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "QuiverImplicitPoisonMagnitude1",
+            "stats": {
+              "base_poison_effect_+%": 20
+            }
+          }
+        ],
+        "fractured": [
+          {
+            "definition": "LifeGainedFromEnemyDeath5",
+            "stats": {
+              "base_life_gained_on_enemy_death": 32
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "IncreasedAccuracy6",
+            "stats": {
+              "accuracy_rating": 169
+            }
+          },
+          {
+            "definition": "DamageWithBows6",
+            "stats": {
+              "damage_+%_with_bow_skills": 45
+            }
+          },
+          {
+            "definition": "AddedColdDamage6",
+            "stats": {
+              "attack_minimum_added_cold_damage": 12,
+              "attack_maximum_added_cold_damage": 18
+            }
+          },
+          {
+            "definition": "Dexterity6",
+            "stats": {
+              "additional_dexterity": 26
+            }
+          },
+          {
+            "definition": "GlobalProjectileSkillGemLevel1",
+            "stats": {
+              "projectile_skill_gem_level_+": 1
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "Plaguefinger",
+      "typeLine": "Gauze Wraps",
+      "baseType": "Gauze Wraps",
+      "rarity": "Unique",
+      "ilvl": 82,
+      "identified": true,
+      "mutated": true,
+      "properties": [
+        {
+          "name": "Vaal Gloves",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "[Evasion|Evasion Rating]",
+          "values": [
+            [
+              "12",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 17
+        },
+        {
+          "name": "[EnergyShield|Energy Shield]",
+          "values": [
+            [
+              "8",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 18
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "30",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "rune"
+        }
+      ],
+      "inventoryId": "Gloves",
+      "x": 0,
+      "y": 0,
+      "flavourText": [
+        "Ulcers, scabs, and pocks, the third army makes its claim."
+      ],
+      "explicitMods": [
+        {
+          "description": "35% increased [Evasion] and [EnergyShield|Energy Shield]"
+        },
+        {
+          "description": "5% increased [Attack] Speed"
+        },
+        {
+          "description": "Cannot inflict [ElementalAilments|Elemental Ailments]"
+        },
+        {
+          "description": "[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Poison] Magnitude"
+        },
+        {
+          "description": "30% chance to [Poison|Poison] on [Hit]"
+        }
+      ],
+      "runeMods": [
+        "+12 to [Dexterity|Dexterity]",
+        "[ShamanOnlyMods|Bonded]: +20 to maximum Life",
+        "[ShamanOnlyMods|Bonded]: +20 to maximum Mana"
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "UniqueLocalIncreasedEvasionAndEnergyShield4",
+            "stats": {
+              "local_evasion_and_energy_shield_+%": 35
+            }
+          },
+          {
+            "definition": "UniqueIncreasedAttackSpeed1",
+            "stats": {
+              "attack_speed_+%": 5
+            }
+          },
+          {
+            "definition": "UniqueCannotInflictElementalAilments1",
+            "stats": {
+              "cannot_inflict_elemental_ailments": 1
+            }
+          },
+          {
+            "definition": "UniqueAllDamageCanPoison1",
+            "stats": {
+              "all_damage_can_poison": 1
+            }
+          },
+          {
+            "definition": "UniqueBaseChanceToPoison2",
+            "stats": {
+              "base_chance_to_poison_on_hit_%": 30
+            }
+          }
+        ]
+      },
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Greater Adept Rune",
+          "baseType": "Greater Adept Rune",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "30",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 0,
+          "descrText": "Place into an empty [Augment] Socket in any Equipment to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "All Equipment: +12 to [Dexterity|Dexterity]"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "[MartialWeapon|Martial Weapon]:",
+            "Adds 6 to 10 [Physical|Physical] Damage to [Attack|Attacks]",
+            "Adds 1 to 16 [Lightning] damage to [Attack|Attacks]",
+            "Wand or Staff: +80 to [Evasion] Rating",
+            "Armour:",
+            "+20 to maximum Life",
+            "+20 to maximum Mana"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    },
+    {
+      "name": "Armageddon League",
+      "typeLine": "Stone Greaves",
+      "baseType": "Stone Greaves",
+      "rarity": "Rare",
+      "ilvl": 56,
+      "identified": true,
+      "properties": [
+        {
+          "name": "Boots",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "[Armour]",
+          "values": [
+            [
+              "165",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 16
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "36",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Strength|Str]",
+          "values": [
+            [
+              "45",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 63
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "rune"
+        }
+      ],
+      "inventoryId": "Boots",
+      "x": 0,
+      "y": 0,
+      "explicitMods": [
+        {
+          "description": "25% increased Movement Speed"
+        },
+        {
+          "description": "24% increased [Armour|Armour]"
+        },
+        {
+          "description": "+18% to [Resistances|Cold Resistance]"
+        },
+        {
+          "description": "+19% to [Resistances|Lightning Resistance]"
+        },
+        {
+          "description": "+37 to [StunThreshold|Stun Threshold]"
+        }
+      ],
+      "runeMods": [
+        "+14% to [Resistances|Cold Resistance]",
+        "[ShamanOnlyMods|Bonded]: +20 to maximum Life",
+        "[ShamanOnlyMods|Bonded]: +20 to maximum Mana"
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "MovementVelocity4",
+            "stats": {
+              "base_movement_velocity_+%": 25
+            }
+          },
+          {
+            "definition": "ColdResist3",
+            "stats": {
+              "base_cold_damage_resistance_%": 18
+            }
+          },
+          {
+            "definition": "LightningResist3",
+            "stats": {
+              "base_lightning_damage_resistance_%": 19
+            }
+          },
+          {
+            "definition": "LocalArmourAndStunThreshold3",
+            "stats": {
+              "local_physical_damage_reduction_rating_+%": 24,
+              "stun_threshold_+": 37
+            }
+          }
+        ]
+      },
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Glacial Rune",
+          "baseType": "Glacial Rune",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "15",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 0,
+          "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "[MartialWeapon|Martial Weapon]: Adds 6 to 10 [Cold|Cold] Damage"
+            },
+            {
+              "description": "Wand or Staff: [Gain] 14% of Damage as Extra [Cold] Damage"
+            },
+            {
+              "description": "Armour: +14% to [Resistances|Cold Resistance]"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "[MartialWeapon|Martial Weapon]: 30% increased [Freeze|Freeze] Buildup",
+            "Wand or Staff: 30% increased [Freeze|Freeze] Buildup",
+            "Armour:",
+            "+20 to maximum Life",
+            "+20 to maximum Mana"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    },
+    {
+      "name": "The Flame of Hope",
+      "typeLine": "Tribal Bow",
+      "baseType": "Tribal Bow",
+      "rarity": "Unique",
+      "ilvl": 71,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Bow]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "[Physical] Damage",
+          "values": [
+            [
+              "37-55",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 9
+        },
+        {
+          "name": "Fire Damage",
+          "values": [
+            [
+              "160-475",
+              4
+            ]
+          ],
+          "displayMode": 0,
+          "type": 10
+        },
+        {
+          "name": "[Critical|Critical Hit] Chance",
+          "values": [
+            [
+              "5.00%",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 12
+        },
+        {
+          "name": "Attacks per Second",
+          "values": [
+            [
+              "1.30",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 13
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "50",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "89",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "sockets": [],
+      "inventoryId": "Weapon2",
+      "x": 0,
+      "y": 0,
+      "flavourText": [
+        "\"So long as a single flame flickers, our akhara lives.\r",
+        "And when there is nothing left to give to the fire,\r",
+        "we shall burn the enemy for warmth!\"\r",
+        "- Varashta, the Winter Sekhema"
+      ],
+      "implicitMods": [
+        {
+          "description": "Targets can be affected by +1 of your [Poison|Poisons] at the same time"
+        }
+      ],
+      "explicitMods": [
+        {
+          "description": "Adds 160 to 475 [Fire|Fire] Damage"
+        },
+        {
+          "description": "13% increased [Attack] Speed"
+        },
+        {
+          "description": "[Ignite|Ignites] inflicted with this [MartialWeapon|Weapon] [AilmentSpread|Spread] to other\nEnemies that stay within 2 metres for 0.5 seconds"
+        },
+        {
+          "description": "Modifiers which make [Ignite] deal damage faster also affect how quickly it [AilmentSpread|Spreads]"
+        },
+        {
+          "description": "[Ignite|Ignites] you inflict deal Damage 65% faster"
+        },
+        {
+          "description": "[AvatarOfFire|Avatar of Fire]"
+        }
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "BowImplicitMaximumPoisonStacks1",
+            "stats": {
+              "number_of_additional_poison_stacks": 1
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "UniqueBlazingVortexSkill1",
+            "stats": {}
+          },
+          {
+            "definition": "UniqueLocalAddedFireDamage12",
+            "stats": {
+              "local_minimum_added_fire_damage": 160,
+              "local_maximum_added_fire_damage": 475
+            }
+          },
+          {
+            "definition": "UniqueLocalIncreasedAttackSpeed37",
+            "stats": {
+              "local_attack_speed_+%": 13
+            }
+          },
+          {
+            "definition": "UniqueBowAttackIgniteProliferation1",
+            "stats": {
+              "local_ignite_proliferation_radius": 20,
+              "visual_flaming_arrows": 1
+            }
+          },
+          {
+            "definition": "IgniteSpeedAppliesToProliferationDelay1",
+            "stats": {
+              "ignite_faster_burn_%_applies_to_ignite_proliferation_delay_ms": 1
+            }
+          },
+          {
+            "definition": "UniqueFasterIgnite1",
+            "stats": {
+              "faster_burn_%": 65
+            }
+          },
+          {
+            "definition": "UniqueAvatarOfFire1",
+            "stats": {
+              "keystone_avatar_of_fire": 1
+            }
+          }
+        ]
+      },
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Blazing Vortex",
+          "baseType": "Blazing Vortex",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[Attack], [Projectile], [AoESkill|AoE], [Physical], [DurationSkill|Duration], [Repeat|Repeatable], [Wind]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "15",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 5
+            },
+            {
+              "name": "Cost",
+              "values": [
+                [
+                  "59 Mana",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            },
+            {
+              "name": "Cooldown Time",
+              "values": [
+                [
+                  "8.00s",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 113
+            },
+            {
+              "name": "Attack Speed",
+              "values": [
+                [
+                  "120% of base",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            },
+            {
+              "name": "Attack Damage",
+              "values": [
+                [
+                  "122%",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "64",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            },
+            {
+              "name": "[Dexterity|Dex]",
+              "values": [
+                [
+                  "113",
+                  0
+                ]
+              ],
+              "displayMode": 1,
+              "type": 64
+            }
+          ],
+          "weaponRequirements": [
+            {
+              "name": "",
+              "values": [
+                [
+                  "[Bow]",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 96
+            }
+          ],
+          "sockets": [
+            {
+              "group": 0,
+              "type": "gem"
+            },
+            {
+              "group": 1,
+              "type": "gem"
+            },
+            {
+              "group": 2,
+              "type": "gem"
+            },
+            {
+              "group": 3,
+              "type": "gem"
+            }
+          ],
+          "gemSockets": [
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "support": false,
+          "secDescrText": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
+          "descrText": "Skills can be managed in the Skills Panel.",
+          "gemTabs": [
+            {
+              "name": "Impact",
+              "pages": [
+                {
+                  "stats": [
+                    "Fires 7 additional [Projectile|Projectiles]",
+                    "Impact radius is 1 metre"
+                  ],
+                  "skillName": "Impact"
+                },
+                {
+                  "properties": [],
+                  "stats": [
+                    "Deals 98.7 [Fire] damage per second",
+                    "Modifiers to [Projectile] Damage apply to this Skill's Damage Over Time effect",
+                    "Vortex spits out 6 copies of [Projectile|Projectiles] fired into it",
+                    "[Limit] 8 Vortices",
+                    "Maximum Vortex duration is 15 seconds",
+                    "Vortex disappears after being [Hit] 3 times",
+                    "Copied [Projectile|Projectiles] deal 18% less damage",
+                    "Copied [Projectile|Projectiles] have a maximum travel distance of 6 metres"
+                  ],
+                  "skillName": "Tornado"
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": [
+            {
+              "name": "",
+              "typeLine": "Cooldown Recovery II",
+              "baseType": "Cooldown Recovery II",
+              "ilvl": 0,
+              "identified": true,
+              "properties": [
+                {
+                  "name": "[SupportGem|Support]",
+                  "values": [],
+                  "displayMode": 0
+                },
+                {
+                  "name": "[SupportGemCategory|Category]",
+                  "values": [
+                    [
+                      "Cooldown Recovery",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                },
+                {
+                  "name": "Cost Multiplier",
+                  "values": [
+                    [
+                      "130%",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "supportGemRequirements": [
+                {
+                  "name": "+5 [Dexterity|Dex]",
+                  "values": [
+                    [
+                      "(5)",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0,
+                  "type": 64
+                }
+              ],
+              "socket": 0,
+              "support": true,
+              "secDescrText": "Supports Skills with Cooldowns, increasing the rate at which those [CooldownRecovery|Cooldowns Recover]. Cannot Support the Skills of [Minion|Minions].",
+              "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+              "gemTabs": [
+                {
+                  "name": "Support",
+                  "pages": [
+                    {
+                      "stats": [
+                        "Supported Skills have 40% increased cooldown recovery rate"
+                      ],
+                      "skillName": ""
+                    }
+                  ]
+                }
+              ],
+              "modifiers": {},
+              "socketedItems": []
+            },
+            {
+              "name": "",
+              "typeLine": "Durability II",
+              "baseType": "Durability II",
+              "ilvl": 0,
+              "identified": true,
+              "properties": [
+                {
+                  "name": "[SupportGem|Support]",
+                  "values": [],
+                  "displayMode": 0
+                },
+                {
+                  "name": "[SupportGemCategory|Category]",
+                  "values": [
+                    [
+                      "Durability",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                },
+                {
+                  "name": "Reservation Multiplier",
+                  "values": [
+                    [
+                      "110%",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "supportGemRequirements": [
+                {
+                  "name": "+5 [Dexterity|Dex]",
+                  "values": [
+                    [
+                      "(5)",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0,
+                  "type": 64
+                }
+              ],
+              "socket": 1,
+              "support": true,
+              "iconTierText": "II",
+              "secDescrText": "Supports Skills which create objects that are destroyed after a set number of [Hit|Hits], allowing for them to last for additional [Hit|Hits]. Cannot Support Skills used by [Minion|Minions].",
+              "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+              "gemTabs": [
+                {
+                  "name": "Support",
+                  "pages": [
+                    {
+                      "stats": [
+                        "Objects created by Supported Skills can be [Hit] +3 times"
+                      ],
+                      "skillName": ""
+                    }
+                  ]
+                }
+              ],
+              "modifiers": {},
+              "socketedItems": []
+            },
+            {
+              "name": "",
+              "typeLine": "Concentrated Area",
+              "baseType": "Concentrated Area",
+              "ilvl": 0,
+              "identified": true,
+              "properties": [
+                {
+                  "name": "[SupportGem|Support], [AoESkill|AoE]",
+                  "values": [],
+                  "displayMode": 0
+                },
+                {
+                  "name": "[SupportGemCategory|Category]",
+                  "values": [
+                    [
+                      "Concentrated Area",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "supportGemRequirements": [
+                {
+                  "name": "+5 [Intelligence|Int]",
+                  "values": [
+                    [
+                      "(5)",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0,
+                  "type": 65
+                }
+              ],
+              "socket": 2,
+              "support": true,
+              "secDescrText": "Supports any Skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.",
+              "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+              "gemTabs": [
+                {
+                  "name": "Support",
+                  "pages": [
+                    {
+                      "stats": [
+                        "Supported Skills deal 30% more Area Damage",
+                        "Supported Skills have 50% less Area of Effect"
+                      ],
+                      "skillName": ""
+                    }
+                  ]
+                }
+              ],
+              "modifiers": {},
+              "socketedItems": []
+            },
+            {
+              "name": "",
+              "typeLine": "Multishot II",
+              "baseType": "Multishot II",
+              "ilvl": 0,
+              "identified": true,
+              "properties": [
+                {
+                  "name": "[SupportGem|Support], [Projectile]",
+                  "values": [],
+                  "displayMode": 0
+                },
+                {
+                  "name": "[SupportGemCategory|Category]",
+                  "values": [
+                    [
+                      "Additional Projectiles",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "supportGemRequirements": [
+                {
+                  "name": "+5 [Dexterity|Dex]",
+                  "values": [
+                    [
+                      "(5)",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0,
+                  "type": 64
+                }
+              ],
+              "socket": 3,
+              "support": true,
+              "iconTierText": "II",
+              "secDescrText": "Supports [Projectile|Projectile] Skills, making them fire extra [Projectile|Projectiles]. Also lowers [Attack] and Cast speed of Supported Skills, as well as lessening their damage.",
+              "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+              "gemTabs": [
+                {
+                  "name": "Support",
+                  "pages": [
+                    {
+                      "stats": [
+                        "Supported Skills deal 25% less Damage",
+                        "Supported Skills fire 2 additional [Projectile|Projectiles]",
+                        "Supported Skills have 20% less [SkillSpeed|Skill Speed]"
+                      ],
+                      "skillName": ""
+                    }
+                  ]
+                }
+              ],
+              "modifiers": {},
+              "socketedItems": []
+            }
+          ]
+        }
+      ],
+      "grantedSkills": [
+        {
+          "name": "Grants Skill",
+          "values": [
+            [
+              "Level 15 Blazing Vortex",
+              25
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "weapon_dps": {
+        "attacks_per_second": 1.3,
+        "damage_components": {
+          "Physical": {
+            "min": 37.0,
+            "max": 55.0,
+            "dps": 59.8
+          },
+          "Fire": {
+            "min": 160.0,
+            "max": 475.0,
+            "dps": 412.75
+          }
+        },
+        "physical_dps": 59.8,
+        "elemental_dps": 412.75,
+        "chaos_dps": 0,
+        "total_dps": 472.55
+      }
+    },
+    {
+      "name": "Pain Stinger",
+      "typeLine": "Tribal Bow",
+      "baseType": "Tribal Bow",
+      "rarity": "Rare",
+      "ilvl": 75,
+      "identified": true,
+      "fractured": true,
+      "forgemarked": true,
+      "desecrated": true,
+      "properties": [
+        {
+          "name": "[Bow]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "[Quality]",
+          "values": [
+            [
+              "+20%",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 6
+        },
+        {
+          "name": "[Physical] Damage",
+          "values": [
+            [
+              "184-290",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 9
+        },
+        {
+          "name": "Fire Damage",
+          "values": [
+            [
+              "48-83",
+              4
+            ]
+          ],
+          "displayMode": 0,
+          "type": 10
+        },
+        {
+          "name": "[Critical|Critical Hit] Chance",
+          "values": [
+            [
+              "5.00%",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 12
+        },
+        {
+          "name": "Attacks per Second",
+          "values": [
+            [
+              "1.35",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 13
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "60",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "89",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "rune"
+        },
+        {
+          "group": 1,
+          "type": "rune"
+        }
+      ],
+      "inventoryId": "Weapon",
+      "x": 0,
+      "y": 0,
+      "implicitMods": [
+        {
+          "description": "Targets can be affected by +1 of your [Poison|Poisons] at the same time"
+        }
+      ],
+      "explicitMods": [
+        {
+          "description": "[ManaLeech|Leeches] 8.56% of [Physical|Physical] Damage as Mana",
+          "flags": {
+            "fractured": true,
+            "forgemarked": true
+          }
+        },
+        {
+          "description": "160% increased [Physical] Damage"
+        },
+        {
+          "description": "17% increased [Attack] Speed"
+        },
+        {
+          "description": "Bow [Attack|Attacks] have +84% [Surpassing] chance to fire an additional [Projectile]"
+        },
+        {
+          "description": "Adds 48 to 83 [Fire|Fire] Damage",
+          "flags": {
+            "desecrated": true
+          }
+        },
+        {
+          "description": "Adds 22 to 38 [Physical|Physical] Damage",
+          "flags": {
+            "crafted": true
+          }
+        }
+      ],
+      "runeMods": [
+        "Bow [Attack|Attacks] fire an additional Arrow",
+        "25% increased [BuffMagnitude|Magnitude] of [Poison] you inflict",
+        "[ShamanOnlyMods|Bonded]: 20% increased [Projectile] Speed"
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "BowImplicitMaximumPoisonStacks1",
+            "stats": {
+              "number_of_additional_poison_stacks": 1
+            }
+          }
+        ],
+        "fractured": [
+          {
+            "definition": "ManaLeechLocal5",
+            "stats": {
+              "local_mana_leech_from_physical_damage_permyriad": 856
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "LocalIncreasedAttackSpeed5",
+            "stats": {
+              "local_attack_speed_+%": 17
+            }
+          },
+          {
+            "definition": "LocalIncreasedPhysicalDamagePercent7",
+            "stats": {
+              "local_physical_damage_+%": 160
+            }
+          },
+          {
+            "definition": "AdditionalArrowChance2",
+            "stats": {
+              "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks": 84
+            }
+          }
+        ],
+        "crafted": [
+          {
+            "definition": "LocalAddedPhysicalDamage7",
+            "stats": {
+              "local_minimum_added_physical_damage": 22,
+              "local_maximum_added_physical_damage": 38
+            }
+          }
+        ],
+        "desecrated": [
+          {
+            "definition": "LocalAddedFireDamage8",
+            "stats": {
+              "local_minimum_added_fire_damage": 48,
+              "local_maximum_added_fire_damage": 83
+            }
+          }
+        ]
+      },
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Countess Seske's Rune of Archery",
+          "baseType": "Countess Seske's Rune of Archery",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[Rune|Rune]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "Limited to",
+              "values": [
+                [
+                  "1",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "requirements": [
+            {
+              "name": "Level",
+              "values": [
+                [
+                  "50",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 62
+            }
+          ],
+          "socket": 0,
+          "descrText": "Place into an empty [Augment] Socket in a Bow to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "Bows: Bow [Attack|Attacks] fire an additional Arrow"
+            }
+          ],
+          "bondedMods": [
+            "[ShamanOnlyMods|Bonded]:",
+            "Bows: 20% increased [Projectile] Speed"
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Soul Core of Tacati",
+          "baseType": "Soul Core of Tacati",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "Stack Size",
+              "values": [
+                [
+                  "1/10",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 32
+            },
+            {
+              "name": "[SoulCore|Soul Core]",
+              "values": [],
+              "displayMode": 0
+            }
+          ],
+          "socket": 1,
+          "descrText": "Place into an empty [Augment] Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other [Augment] items.",
+          "explicitMods": [
+            {
+              "description": "[MartialWeapon|Martial Weapon]: 25% increased [BuffMagnitude|Magnitude] of [Poison] you inflict"
+            },
+            {
+              "description": "Armour: +13% to [Resistances|Chaos Resistance]"
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ],
+      "weapon_dps": {
+        "attacks_per_second": 1.35,
+        "damage_components": {
+          "Physical": {
+            "min": 184.0,
+            "max": 290.0,
+            "dps": 319.95
+          },
+          "Fire": {
+            "min": 48.0,
+            "max": 83.0,
+            "dps": 88.43
+          }
+        },
+        "physical_dps": 319.95,
+        "elemental_dps": 88.43,
+        "chaos_dps": 0,
+        "total_dps": 408.38
+      }
+    },
+    {
+      "name": "Kalandra's Touch",
+      "typeLine": "Ring",
+      "baseType": "Ring",
+      "rarity": "Unique",
+      "ilvl": 79,
+      "identified": true,
+      "duplicated": true,
+      "properties": [
+        {
+          "name": "Ring",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        }
+      ],
+      "inventoryId": "Ring2",
+      "x": 0,
+      "y": 0,
+      "flavourText": [
+        "Power is a matter of perspective."
+      ],
+      "explicitMods": [
+        {
+          "description": "Reflects opposite Ring"
+        }
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "UniqueDuplicatesRingStats1",
+            "stats": {
+              "local_ring_duplicate_other_ring": 1
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Dawnlit Grounding Charm of the Sylvan",
+      "baseType": "Grounding Charm",
+      "rarity": "Magic",
+      "ilvl": 53,
+      "identified": true,
+      "properties": [
+        {
+          "name": "Charm",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Lasts {0} Seconds",
+          "values": [
+            [
+              "3",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Consumes {0} of {1} Charges on use",
+          "values": [
+            [
+              "30",
+              0
+            ],
+            [
+              "40",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Currently has {0} Charges",
+          "values": [
+            [
+              "40",
+              0
+            ]
+          ],
+          "displayMode": 3
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "36",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Flask",
+      "x": 4,
+      "y": 0,
+      "descrText": "Used automatically when condition is met. Can only hold charges while in belt. Refill at [Wells|Wells] or by killing monsters.",
+      "implicitMods": [
+        {
+          "description": "Used when you become [Shock|Shocked]"
+        }
+      ],
+      "explicitMods": [
+        {
+          "description": "Gains 0.25 Charges per Second"
+        },
+        {
+          "description": "Also grants 95 [Guard]"
+        }
+      ],
+      "utilityMods": [
+        "Grants Immunity to [Shock|Shock]"
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "CharmImplicitUseOnShock1",
+            "stats": {
+              "local_flask_use_on_affected_by_shock": 1
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "FlaskFillChargesPerMinute3",
+            "stats": {
+              "local_flask_gain_X_charges_every_minute": 15
+            }
+          },
+          {
+            "definition": "CharmGuardWhileActive2",
+            "stats": {
+              "charm_gain_X_guard_for_duration": 95
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Concentrated Ultimate Mana Flask of the Distiller",
+      "baseType": "Ultimate Mana Flask",
+      "rarity": "Magic",
+      "ilvl": 60,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Flask]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Recovers {0} Mana over {1} Seconds",
+          "values": [
+            [
+              "527",
+              1
+            ],
+            [
+              "3",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Consumes {0} of {1} Charges on use",
+          "values": [
+            [
+              "7",
+              1
+            ],
+            [
+              "75",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Currently has {0} Charges",
+          "values": [
+            [
+              "75",
+              0
+            ]
+          ],
+          "displayMode": 3
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "60",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Flask",
+      "x": 1,
+      "y": 0,
+      "descrText": "Right click to drink. Can only hold charges while in belt. Refill at [Wells|Wells] or by killing monsters.",
+      "explicitMods": [
+        {
+          "description": "70% increased Amount Recovered"
+        },
+        {
+          "description": "24% reduced Charges per use"
+        }
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "FlaskIncreasedRecoveryAmount6",
+            "stats": {
+              "local_flask_amount_to_recover_+%": 70
+            }
+          },
+          {
+            "definition": "FlaskChargesUsed4__",
+            "stats": {
+              "local_charges_used_+%": -24
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Opaque Ultimate Life Flask of the Apprentice",
+      "baseType": "Ultimate Life Flask",
+      "rarity": "Magic",
+      "ilvl": 61,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Flask]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Recovers {0} Life over {1} Seconds",
+          "values": [
+            [
+              "1306",
+              1
+            ],
+            [
+              "3",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Consumes {0} of {1} Charges on use",
+          "values": [
+            [
+              "8",
+              1
+            ],
+            [
+              "75",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Currently has {0} Charges",
+          "values": [
+            [
+              "75",
+              0
+            ]
+          ],
+          "displayMode": 3
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "60",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Flask",
+      "x": 0,
+      "y": 0,
+      "descrText": "Right click to drink. Can only hold charges while in belt. Refill at [Wells|Wells] or by killing monsters.",
+      "explicitMods": [
+        {
+          "description": "42% increased Amount Recovered"
+        },
+        {
+          "description": "16% reduced Charges per use"
+        }
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "FlaskIncreasedRecoveryAmount1",
+            "stats": {
+              "local_flask_amount_to_recover_+%": 42
+            }
+          },
+          {
+            "definition": "FlaskChargesUsed1",
+            "stats": {
+              "local_charges_used_+%": -16
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Ruby Charm",
+      "baseType": "Ruby Charm",
+      "rarity": "Normal",
+      "ilvl": 11,
+      "identified": true,
+      "properties": [
+        {
+          "name": "Charm",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Lasts {0} Seconds",
+          "values": [
+            [
+              "4",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Consumes {0} of {1} Charges on use",
+          "values": [
+            [
+              "20",
+              0
+            ],
+            [
+              "40",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Currently has {0} Charges",
+          "values": [
+            [
+              "40",
+              0
+            ]
+          ],
+          "displayMode": 3
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "5",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Flask",
+      "x": 3,
+      "y": 0,
+      "descrText": "Used automatically when condition is met. Can only hold charges while in belt. Refill at [Wells|Wells] or by killing monsters.",
+      "implicitMods": [
+        {
+          "description": "Used when you take [Fire] damage from a [Hit]"
+        }
+      ],
+      "utilityMods": [
+        "+25% to [Resistances|Fire Resistance]"
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "CharmImplicitUseOnFireDamage1",
+            "stats": {
+              "local_flask_use_on_fire_damage_taken": 1
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "Plague Whorl",
+      "typeLine": "Gold Ring",
+      "baseType": "Gold Ring",
+      "rarity": "Rare",
+      "ilvl": 82,
+      "identified": true,
+      "fractured": true,
+      "forgemarked": true,
+      "desecrated": true,
+      "properties": [
+        {
+          "name": "Ring",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "60",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Ring",
+      "x": 0,
+      "y": 0,
+      "implicitMods": [
+        {
+          "description": "10% increased [ItemRarity|Rarity of Items] found"
+        }
+      ],
+      "explicitMods": [
+        {
+          "description": "Adds 7 to 15 [Physical|Physical] Damage to [Attack|Attacks]",
+          "flags": {
+            "fractured": true,
+            "forgemarked": true
+          }
+        },
+        {
+          "description": "40% increased [Cold] Damage"
+        },
+        {
+          "description": "+122 to maximum Life"
+        },
+        {
+          "description": "+16% to all [ElementalDamage|Elemental] [Resistances]"
+        },
+        {
+          "description": "10% increased Skill Effect Duration",
+          "flags": {
+            "desecrated": true
+          }
+        },
+        {
+          "description": "15% increased [ItemRarity|Rarity of Items] found",
+          "flags": {
+            "crafted": true
+          }
+        }
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "RingImplicitItemFoundRarityIncrease1",
+            "stats": {
+              "base_item_found_rarity_+%": 10
+            }
+          }
+        ],
+        "fractured": [
+          {
+            "definition": "AddedPhysicalDamage6",
+            "stats": {
+              "attack_minimum_added_physical_damage": 7,
+              "attack_maximum_added_physical_damage": 15
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "AllResistances5",
+            "stats": {
+              "base_resist_all_elements_%": 16
+            }
+          },
+          {
+            "definition": "IncreasedLife8",
+            "stats": {
+              "base_maximum_life": 122
+            }
+          },
+          {
+            "definition": "ColdDamagePercent6",
+            "stats": {
+              "cold_damage_+%": 40
+            }
+          }
+        ],
+        "crafted": [
+          {
+            "definition": "ItemFoundRarityIncrease3",
+            "stats": {
+              "base_item_found_rarity_+%": 15
+            }
+          }
+        ],
+        "desecrated": [
+          {
+            "definition": "AbyssModRingAmuletAmanamuSuffixSkillEffectDuration",
+            "stats": {
+              "skill_effect_duration_+%": 10
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Sapphire Charm",
+      "baseType": "Sapphire Charm",
+      "rarity": "Normal",
+      "ilvl": 5,
+      "identified": true,
+      "properties": [
+        {
+          "name": "Charm",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Lasts {0} Seconds",
+          "values": [
+            [
+              "4",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Consumes {0} of {1} Charges on use",
+          "values": [
+            [
+              "20",
+              0
+            ],
+            [
+              "40",
+              0
+            ]
+          ],
+          "displayMode": 3
+        },
+        {
+          "name": "Currently has {0} Charges",
+          "values": [
+            [
+              "40",
+              0
+            ]
+          ],
+          "displayMode": 3
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "5",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Flask",
+      "x": 2,
+      "y": 0,
+      "descrText": "Used automatically when condition is met. Can only hold charges while in belt. Refill at [Wells|Wells] or by killing monsters.",
+      "implicitMods": [
+        {
+          "description": "Used when you take [Cold] damage from a [Hit]"
+        }
+      ],
+      "utilityMods": [
+        "+25% to [Resistances|Cold Resistance]"
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "CharmImplicitUseOnColdDamage1",
+            "stats": {
+              "local_flask_use_on_cold_damage_taken": 1
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "Skull Collar",
+      "typeLine": "Lapis Amulet",
+      "baseType": "Lapis Amulet",
+      "rarity": "Rare",
+      "ilvl": 80,
+      "identified": true,
+      "fractured": true,
+      "desecrated": true,
+      "properties": [
+        {
+          "name": "Amulet",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "60",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Amulet",
+      "x": 0,
+      "y": 0,
+      "implicitMods": [
+        {
+          "description": "+15 to [Intelligence|Intelligence]"
+        }
+      ],
+      "explicitMods": [
+        {
+          "description": "+50 to maximum [EnergyShield|Energy Shield]",
+          "flags": {
+            "fractured": true
+          }
+        },
+        {
+          "description": "+112 to [Accuracy|Accuracy] Rating"
+        },
+        {
+          "description": "+3 to Level of all [Projectile] Skills"
+        },
+        {
+          "description": "+26 to [Intelligence|Intelligence]"
+        },
+        {
+          "description": "+10% to all [ElementalDamage|Elemental] [Resistances]"
+        },
+        {
+          "description": "34% increased maximum [EnergyShield|Energy Shield]",
+          "flags": {
+            "desecrated": true
+          }
+        }
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "AmuletImplicitIntelligence1",
+            "stats": {
+              "additional_intelligence": 15
+            }
+          }
+        ],
+        "fractured": [
+          {
+            "definition": "IncreasedEnergyShield6",
+            "stats": {
+              "base_maximum_energy_shield": 50
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "Intelligence6",
+            "stats": {
+              "additional_intelligence": 26
+            }
+          },
+          {
+            "definition": "IncreasedAccuracy4",
+            "stats": {
+              "accuracy_rating": 112
+            }
+          },
+          {
+            "definition": "GlobalProjectileSkillGemLevel3",
+            "stats": {
+              "projectile_skill_gem_level_+": 3
+            }
+          },
+          {
+            "definition": "AllResistances3",
+            "stats": {
+              "base_resist_all_elements_%": 10
+            }
+          }
+        ],
+        "desecrated": [
+          {
+            "definition": "IncreasedEnergyShieldPercent5",
+            "stats": {
+              "maximum_energy_shield_+%": 34
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "Ingenuity",
+      "typeLine": "Utility Belt",
+      "baseType": "Utility Belt",
+      "rarity": "Unique",
+      "ilvl": 82,
+      "identified": true,
+      "properties": [
+        {
+          "name": "Belt",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "55",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        }
+      ],
+      "inventoryId": "Belt",
+      "x": 0,
+      "y": 0,
+      "flavourText": [
+        "Experiments with geomancy taught\r",
+        "the Maji more than they ever expected."
+      ],
+      "implicitMods": [
+        {
+          "description": "Has 2 [Charm] Slots"
+        },
+        {
+          "description": "20% of [Flask|Flask] Recovery applied Instantly"
+        }
+      ],
+      "explicitMods": [
+        {
+          "description": "15% increased [Charm] Charges gained"
+        },
+        {
+          "description": "6% increased [Charm] Charges used"
+        },
+        {
+          "description": "21% increased bonuses gained from left Equipped Ring"
+        },
+        {
+          "description": "26% increased bonuses gained from right Equipped Ring"
+        }
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "BeltImplicitInstantFlaskRecoveryPercent1",
+            "stats": {
+              "flask_recovery_amount_%_to_recover_instantly": 20
+            }
+          },
+          {
+            "definition": "BeltImplicitCharmSlots2",
+            "stats": {
+              "local_charm_slots": 2
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "UniqueIncreasedCharmChargesGained1",
+            "stats": {
+              "charm_charges_gained_+%": 15
+            }
+          },
+          {
+            "definition": "UniqueReducedCharmChargesUsed2",
+            "stats": {
+              "charm_charges_used_+%": 6
+            }
+          },
+          {
+            "definition": "UniqueIncreasedLeftRingBonuses1",
+            "stats": {
+              "equipped_ring1_effect_of_bonuses_+%": 21
+            }
+          },
+          {
+            "definition": "UniqueIncreasedRightRingBonuses1",
+            "stats": {
+              "equipped_ring2_effect_of_bonuses_+%": 26
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    }
+  ],
+  "jewels": [
+    {
+      "name": "Fulgent Curio",
+      "typeLine": "Time-Lost Sapphire",
+      "baseType": "Time-Lost Sapphire",
+      "rarity": "Rare",
+      "ilvl": 80,
+      "identified": true,
+      "corrupted": true,
+      "fractured": true,
+      "forgemarked": true,
+      "properties": [
+        {
+          "name": "[Jewel]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Radius",
+          "values": [
+            [
+              "Small",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 24
+        }
+      ],
+      "inventoryId": "PassiveJewels",
+      "x": 2,
+      "y": 0,
+      "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+      "explicitMods": [
+        {
+          "description": "[SmallPassive|Small Passive] Skills in Radius also grant Add 1% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+          "flags": {
+            "fractured": true,
+            "forgemarked": true
+          }
+        },
+        {
+          "description": "Notable Passive Skills in Radius also grant 9% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] you inflict with [Critical|Critical Hits]",
+          "flags": {
+            "fractured": true,
+            "forgemarked": true
+          }
+        },
+        {
+          "description": "Notable Passive Skills in Radius also grant Recover 1% of maximum Mana on Kill"
+        },
+        {
+          "description": "[SmallPassive|Small Passive] Skills in Radius also grant 2% increased [Trap] Damage"
+        }
+      ],
+      "modifiers": {
+        "implicit": [
+          {
+            "definition": "JewelRadiusImplicit",
+            "stats": {
+              "local_jewel_effect_base_radius": 1000
+            }
+          }
+        ],
+        "fractured": [
+          {
+            "definition": "JewelRadiusStunThresholdfromEnergyShield",
+            "stats": {
+              "add_%_maximum_energy_shield_to_stun_threshold": 1
+            }
+          },
+          {
+            "definition": "JewelRadiusCriticalAilmentEffect",
+            "stats": {
+              "critical_hit_damaging_ailment_effect_+%": 9
+            }
+          }
+        ],
+        "explicit": [
+          {
+            "definition": "JewelRadiusManaonKill",
+            "stats": {
+              "maximum_mana_%_gained_on_kill": 1
+            }
+          },
+          {
+            "definition": "JewelRadiusTrapDamage",
+            "stats": {
+              "trap_damage_+%": 2
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "Fulgent Star",
+      "typeLine": "Emerald",
+      "baseType": "Emerald",
+      "rarity": "Rare",
+      "ilvl": 68,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Jewel]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        }
+      ],
+      "inventoryId": "PassiveJewels",
+      "x": 1,
+      "y": 0,
+      "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+      "explicitMods": [
+        {
+          "description": "8% increased [Flask|Flask] Effect Duration"
+        },
+        {
+          "description": "9% increased [ElementalDamage|Elemental Damage]"
+        },
+        {
+          "description": "11% increased [Projectile] Damage"
+        }
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "JewelProjectileDamage",
+            "stats": {
+              "projectile_damage_+%": 11
+            }
+          },
+          {
+            "definition": "JewelElementalDamage",
+            "stats": {
+              "elemental_damage_+%": 9
+            }
+          },
+          {
+            "definition": "JewelFlaskDuration",
+            "stats": {
+              "flask_duration_+%": 8
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "Heart of the Well",
+      "typeLine": "Diamond",
+      "baseType": "Diamond",
+      "rarity": "Unique",
+      "ilvl": 83,
+      "identified": true,
+      "desecrated": true,
+      "properties": [
+        {
+          "name": "[Jewel]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Limited to",
+          "values": [
+            [
+              "1",
+              0
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "inventoryId": "PassiveJewels",
+      "x": 4,
+      "y": 0,
+      "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+      "flavourText": [
+        "Countless souls scream in agonising harmony,\r",
+        "forever sinking under the weight of the newly dead."
+      ],
+      "explicitMods": [
+        {
+          "description": "[Gain] 13% of Damage as Extra [Fire] Damage",
+          "flags": {
+            "desecrated": true
+          }
+        },
+        {
+          "description": "[Gain] 9% of Damage as Extra [Chaos] Damage",
+          "flags": {
+            "desecrated": true
+          }
+        },
+        {
+          "description": "+1% to [MaximumResistances|Maximum Fire Resistance]",
+          "flags": {
+            "desecrated": true
+          }
+        },
+        {
+          "description": "Add 9% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]",
+          "flags": {
+            "desecrated": true
+          }
+        }
+      ],
+      "modifiers": {
+        "desecrated": [
+          {
+            "definition": "UniqueHeartPrefixDamageGainedAsFire",
+            "stats": {
+              "non_skill_base_all_damage_%_to_gain_as_fire": 13
+            }
+          },
+          {
+            "definition": "UniqueHeartPrefixDamageGainedAsCold",
+            "stats": {
+              "non_skill_base_all_damage_%_to_gain_as_chaos": 9
+            }
+          },
+          {
+            "definition": "UniqueHeartSuffixStunThresholdfromEnergyShield",
+            "stats": {
+              "add_%_maximum_energy_shield_to_stun_threshold": 9
+            }
+          },
+          {
+            "definition": "UniqueHeartSuffixMaximumFireResist",
+            "stats": {
+              "base_maximum_fire_damage_resistance_%": 1
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    },
+    {
+      "name": "Prism of Belief",
+      "typeLine": "Diamond",
+      "baseType": "Diamond",
+      "rarity": "Unique",
+      "ilvl": 76,
+      "identified": true,
+      "corrupted": true,
+      "properties": [
+        {
+          "name": "[Jewel]",
+          "values": [],
+          "displayMode": 0,
+          "type": 109
+        },
+        {
+          "name": "Limited to",
+          "values": [
+            [
+              "1",
+              0
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "inventoryId": "PassiveJewels",
+      "x": 53,
+      "y": 0,
+      "descrText": "Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.",
+      "flavourText": [
+        "Entropy can be reversed."
+      ],
+      "explicitMods": [
+        {
+          "description": "+2 to Level of all Poisonburst Arrow Skills"
+        }
+      ],
+      "modifiers": {
+        "explicit": [
+          {
+            "definition": "UniqueJewelSpecificSkillLevelBonus2",
+            "stats": {
+              "unique_jewel_specific_skill_level_+_skill": 171,
+              "unique_jewel_specific_skill_level_+_level": 2
+            }
+          }
+        ]
+      },
+      "socketedItems": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "",
+      "typeLine": "Blazing Vortex",
+      "baseType": "Blazing Vortex",
+      "ilvl": 0,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Attack], [Projectile], [AoESkill|AoE], [Physical], [DurationSkill|Duration], [Repeat|Repeatable], [Wind]",
+          "values": [],
+          "displayMode": 0
+        },
+        {
+          "name": "Level",
+          "values": [
+            [
+              "15",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 5
+        },
+        {
+          "name": "Cost",
+          "values": [
+            [
+              "59 Mana",
+              0
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "Cooldown Time",
+          "values": [
+            [
+              "8.00s",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 113
+        },
+        {
+          "name": "Attack Speed",
+          "values": [
+            [
+              "120% of base",
+              0
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "Attack Damage",
+          "values": [
+            [
+              "122%",
+              0
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "64",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "113",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "weaponRequirements": [
+        {
+          "name": "",
+          "values": [
+            [
+              "[Bow]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 96
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "gem"
+        },
+        {
+          "group": 1,
+          "type": "gem"
+        },
+        {
+          "group": 2,
+          "type": "gem"
+        },
+        {
+          "group": 3,
+          "type": "gem"
+        }
+      ],
+      "gemSockets": [
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "inventoryId": null,
+      "x": null,
+      "y": null,
+      "support": false,
+      "secDescrText": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing [Fire] damage over time and [Hinder|Hindering] enemies standing in it. Arrows, thrown [Spear|Spears] and [Crossbow] bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied [Projectile|Projectiles]. Vortices last for a duration, or until they have copied a number of [Projectile|Projectiles]. Copied [Projectile|Projectiles] can be copied by other Vortices. [Return|Returning] [Projectile|Projectiles] cannot be copied.",
+      "descrText": "Skills can be managed in the Skills Panel.",
+      "gemTabs": [
+        {
+          "name": "Impact",
+          "pages": [
+            {
+              "stats": [
+                "Fires 7 additional [Projectile|Projectiles]",
+                "Impact radius is 1 metre"
+              ],
+              "skillName": "Impact"
+            },
+            {
+              "properties": [],
+              "stats": [
+                "Deals 98.7 [Fire] damage per second",
+                "Modifiers to [Projectile] Damage apply to this Skill's Damage Over Time effect",
+                "Vortex spits out 6 copies of [Projectile|Projectiles] fired into it",
+                "[Limit] 8 Vortices",
+                "Maximum Vortex duration is 15 seconds",
+                "Vortex disappears after being [Hit] 3 times",
+                "Copied [Projectile|Projectiles] deal 18% less damage",
+                "Copied [Projectile|Projectiles] have a maximum travel distance of 6 metres"
+              ],
+              "skillName": "Tornado"
+            }
+          ]
+        }
+      ],
+      "modifiers": {},
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Cooldown Recovery II",
+          "baseType": "Cooldown Recovery II",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Cooldown Recovery",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            },
+            {
+              "name": "Cost Multiplier",
+              "values": [
+                [
+                  "130%",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Dexterity|Dex]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 64
+            }
+          ],
+          "socket": 0,
+          "support": true,
+          "secDescrText": "Supports Skills with Cooldowns, increasing the rate at which those [CooldownRecovery|Cooldowns Recover]. Cannot Support the Skills of [Minion|Minions].",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "Supported Skills have 40% increased cooldown recovery rate"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Durability II",
+          "baseType": "Durability II",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Durability",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            },
+            {
+              "name": "Reservation Multiplier",
+              "values": [
+                [
+                  "110%",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Dexterity|Dex]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 64
+            }
+          ],
+          "socket": 1,
+          "support": true,
+          "iconTierText": "II",
+          "secDescrText": "Supports Skills which create objects that are destroyed after a set number of [Hit|Hits], allowing for them to last for additional [Hit|Hits]. Cannot Support Skills used by [Minion|Minions].",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "Objects created by Supported Skills can be [Hit] +3 times"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Concentrated Area",
+          "baseType": "Concentrated Area",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support], [AoESkill|AoE]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Concentrated Area",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Intelligence|Int]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 65
+            }
+          ],
+          "socket": 2,
+          "support": true,
+          "secDescrText": "Supports any Skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "Supported Skills deal 30% more Area Damage",
+                    "Supported Skills have 50% less Area of Effect"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Multishot II",
+          "baseType": "Multishot II",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support], [Projectile]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Additional Projectiles",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Dexterity|Dex]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 64
+            }
+          ],
+          "socket": 3,
+          "support": true,
+          "iconTierText": "II",
+          "secDescrText": "Supports [Projectile|Projectile] Skills, making them fire extra [Projectile|Projectiles]. Also lowers [Attack] and Cast speed of Supported Skills, as well as lessening their damage.",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "Supported Skills deal 25% less Damage",
+                    "Supported Skills fire 2 additional [Projectile|Projectiles]",
+                    "Supported Skills have 20% less [SkillSpeed|Skill Speed]"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    },
+    {
+      "name": "",
+      "typeLine": "Wind Dancer",
+      "baseType": "Wind Dancer",
+      "ilvl": 0,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Buff], [Attack], [Persistent], [Trigger], [AoESkill|AoE], [GainsStages|Staged]",
+          "values": [],
+          "displayMode": 0
+        },
+        {
+          "name": "Level",
+          "values": [
+            [
+              "14",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 5
+        },
+        {
+          "name": "Reservation",
+          "values": [
+            [
+              "30 [Spirit]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 104
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "58",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "103",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "weaponRequirements": [
+        {
+          "name": "",
+          "values": [
+            [
+              "Any [MartialWeapon|Martial Weapon]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 96
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "gem"
+        },
+        {
+          "group": 1,
+          "type": "gem"
+        }
+      ],
+      "gemSockets": [
+        "W",
+        "W"
+      ],
+      "inventoryId": "SkillSlots",
+      "x": 4,
+      "y": 0,
+      "support": false,
+      "secDescrText": "While active, periodically grants stages of a buff that gives you more [Evasion] per stage. Being [Hit] by an Enemy while you have this buff consumes all stages to [Trigger] Gale Force, damaging and [Knockback|Knocking Back] enemies around you.",
+      "descrText": "Skills can be managed in the Skills Panel.",
+      "gemTabs": [
+        {
+          "name": "Buff",
+          "pages": [
+            {
+              "stats": [
+                "3 maximum stages",
+                "Gain a stage every 1.24 seconds",
+                "10% more [Evasion] Rating per stage\nLose all stages when [Hit] by an Enemy to [Trigger] Gale Force"
+              ],
+              "skillName": "Buff"
+            }
+          ]
+        },
+        {
+          "name": "Gale Force",
+          "pages": [
+            {
+              "properties": [
+                {
+                  "name": "Cooldown Time",
+                  "values": [
+                    [
+                      "0.25s",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0,
+                  "type": 113
+                },
+                {
+                  "name": "Attack Damage",
+                  "values": [
+                    [
+                      "53%",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "stats": [
+                "[Knockback|Knocks Back] Enemies",
+                "Explosion radius is 1.6 metres",
+                "100% more area of effect per stage lost",
+                "50% more damage per stage lost",
+                "25% more [Knockback] distance per stage lost"
+              ],
+              "skillName": "Gale Force"
+            }
+          ]
+        }
+      ],
+      "modifiers": {},
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Surprise Attack",
+          "baseType": "Surprise Attack",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Blind",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            },
+            {
+              "name": "Cost Multiplier",
+              "values": [
+                [
+                  "110%",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Dexterity|Dex]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 64
+            }
+          ],
+          "socket": 0,
+          "support": true,
+          "secDescrText": "Supports any Skill that [Hit|Hits], causing it to [Blind|Blind] on [Hit] against targets on full life.",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "Supported Skills [Blind] full life Enemies on [Hit]"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    },
+    {
+      "name": "",
+      "typeLine": "Herald of Plague",
+      "baseType": "Herald of Plague",
+      "ilvl": 0,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Buff], [Persistent], [Chaos], [Herald]",
+          "values": [],
+          "displayMode": 0
+        },
+        {
+          "name": "Level",
+          "values": [
+            [
+              "15",
+              1
+            ]
+          ],
+          "displayMode": 0,
+          "type": 5
+        },
+        {
+          "name": "",
+          "values": [
+            [
+              "14 Levels from Gem",
+              0
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "",
+          "values": [
+            [
+              "+1 Level from Support",
+              1
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "Reservation",
+          "values": [
+            [
+              "30 [Spirit]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 104
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "58",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "103",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "weaponRequirements": [
+        {
+          "name": "",
+          "values": [
+            [
+              "Any [MartialWeapon|Martial Weapon]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 96
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "gem"
+        },
+        {
+          "group": 1,
+          "type": "gem"
+        }
+      ],
+      "gemSockets": [
+        "W",
+        "W"
+      ],
+      "inventoryId": "SkillSlots",
+      "x": 5,
+      "y": 0,
+      "support": false,
+      "secDescrText": "While active, killing a [Poison|Poisoned] enemy spreads its [Poison] to other nearby enemies, and has a chance to also [Hinder] them.",
+      "descrText": "Skills can be managed in the Skills Panel.",
+      "gemTabs": [
+        {
+          "name": "Herald of Plague",
+          "pages": [
+            {
+              "stats": [
+                "Each [Poison] affecting enemies you Kill is [AilmentSpread|Spread] to an enemy within 1.7 metres",
+                "24% chance to [Hinder] enemies on spreading [Poison] to them"
+              ],
+              "skillName": "Herald of Plague"
+            }
+          ]
+        }
+      ],
+      "modifiers": {},
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Chaos Mastery",
+          "baseType": "Chaos Mastery",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support], [Chaos]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Mastery",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Intelligence|Int]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 65
+            }
+          ],
+          "socket": 0,
+          "support": true,
+          "secDescrText": "Supports [Chaos] Skills, granting them an additional level. Cannot Support Skills which do not have levels.",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "+1 to Level of Supported [Chaos] Skills"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    },
+    {
+      "name": "",
+      "typeLine": "Toxic Growth",
+      "baseType": "Toxic Growth",
+      "ilvl": 0,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Attack], [Projectile], [AoESkill|AoE], [Chaos], [Repeat|Repeatable], [Plant]",
+          "values": [],
+          "displayMode": 0
+        },
+        {
+          "name": "Level",
+          "values": [
+            [
+              "14",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 5
+        },
+        {
+          "name": "Cost",
+          "values": [
+            [
+              "39 Mana",
+              0
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "Attack Damage",
+          "values": [
+            [
+              "47%",
+              0
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "58",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "103",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "weaponRequirements": [
+        {
+          "name": "",
+          "values": [
+            [
+              "[Bow]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 96
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "gem"
+        },
+        {
+          "group": 1,
+          "type": "gem"
+        }
+      ],
+      "gemSockets": [
+        "W",
+        "W"
+      ],
+      "inventoryId": "SkillSlots",
+      "x": 3,
+      "y": 0,
+      "support": false,
+      "secDescrText": "Fire a rain of Toxic Pustules into the air. The Pustules deal damage on impact, then [DetonationTime|Detonate] after a delay. They can also be [Poison|Poisoned], causing them to [DetonationTime|Detonate] faster and more violently.",
+      "descrText": "Skills can be managed in the Skills Panel.",
+      "gemTabs": [
+        {
+          "name": "Pustules",
+          "pages": [
+            {
+              "stats": [
+                "[DetonationTime|Detonation Time] is 15 seconds",
+                "Fires 4 Pustules",
+                "[Limit] 12 pustules"
+              ],
+              "skillName": "Pustules"
+            },
+            {
+              "properties": [
+                {
+                  "name": "Attack Damage",
+                  "values": [
+                    [
+                      "72%",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "stats": [
+                "100% chance to [Poison|Poison] on [Hit]",
+                "Explosion radius is 0.8 metres",
+                "[Plant|Overgrown] Pustules count as taking 41.2 additional [Poison] damage per second",
+                "Pustules [DetonationTime|Detonate] 1% faster per 0.84 damage taken from [Poison]",
+                "[Poison|Poison] damage taken adds up to 1.5 metres to explosion radius",
+                "[Poison|Poison] damage taken grants up to 300% more damage",
+                "Pustules have maximum bonus to damage and radius after taking 494 total damage from [Poison]"
+              ],
+              "skillName": "Explosion"
+            }
+          ]
+        }
+      ],
+      "modifiers": {},
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Poisonburst Arrow",
+      "baseType": "Poisonburst Arrow",
+      "ilvl": 0,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Attack], [Projectile], [AoESkill|AoE], [Chaos], [DurationSkill|Duration], [Repeat|Repeatable]",
+          "values": [],
+          "displayMode": 0
+        },
+        {
+          "name": "Level",
+          "values": [
+            [
+              "14",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 5
+        },
+        {
+          "name": "Cost",
+          "values": [
+            [
+              "23 Mana",
+              0
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "Attack Damage",
+          "values": [
+            [
+              "205%",
+              0
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "58",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "103",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "weaponRequirements": [
+        {
+          "name": "",
+          "values": [
+            [
+              "[Bow]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 96
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "gem"
+        },
+        {
+          "group": 1,
+          "type": "gem"
+        }
+      ],
+      "gemSockets": [
+        "W",
+        "W"
+      ],
+      "inventoryId": "SkillSlots",
+      "x": 2,
+      "y": 0,
+      "support": false,
+      "secDescrText": "Fire a virulent arrow that creates a burst of [Poison|Poison] on hit, affecting all enemies in an area.",
+      "descrText": "Skills can be managed in the Skills Panel.",
+      "gemTabs": [
+        {
+          "name": "Arrow",
+          "pages": [
+            {
+              "skillName": "Arrow"
+            },
+            {
+              "properties": [],
+              "stats": [
+                "Poison inflicted by this Skill is affected by Modifiers to Skill Effect Duration",
+                "Does not [Hit], but [Poison|Poisons] targets as though [Hit|Hitting] them",
+                "Burst radius is 2.1 metres",
+                "[Poison] duration is 4 seconds"
+              ],
+              "skillName": "Poison Burst"
+            }
+          ]
+        }
+      ],
+      "modifiers": {},
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Vine Arrow",
+      "baseType": "Vine Arrow",
+      "ilvl": 0,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Attack], [Projectile], [AoESkill|AoE], [Chaos], [DurationSkill|Duration], [Repeat|Repeatable], [Plant]",
+          "values": [],
+          "displayMode": 0
+        },
+        {
+          "name": "Level",
+          "values": [
+            [
+              "14",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 5
+        },
+        {
+          "name": "Cost",
+          "values": [
+            [
+              "29 Mana",
+              0
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "Attack Damage",
+          "values": [
+            [
+              "163%",
+              0
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "58",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "103",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "weaponRequirements": [
+        {
+          "name": "",
+          "values": [
+            [
+              "[Bow]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 96
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "gem"
+        },
+        {
+          "group": 1,
+          "type": "gem"
+        }
+      ],
+      "gemSockets": [
+        "W",
+        "W"
+      ],
+      "inventoryId": "SkillSlots",
+      "x": 1,
+      "y": 0,
+      "support": false,
+      "secDescrText": "Fire an arrow into the air that lands after a short delay, damaging enemies and causing a plant to spring up at the impact location. The plant sprouts vines that latch onto nearby enemies, [Slow|Slowing] their movement speed and dealing [Chaos] damage over time. The plant can be [Poison|Poisoned], causing it to deal more damage.",
+      "descrText": "Skills can be managed in the Skills Panel.",
+      "gemTabs": [
+        {
+          "name": "Impact",
+          "pages": [
+            {
+              "stats": [
+                "[Limit] 2 Plants",
+                "Impact radius is 0.8 metres"
+              ],
+              "skillName": "Impact"
+            },
+            {
+              "properties": [],
+              "stats": [
+                "Deals 109.8 [Chaos|Chaos] damage per second",
+                "50% more damage when [Plant|Overgrown]",
+                "Vines attach to enemies within a 2.4 metre radius",
+                "Vines [Slow] enemy movement speed by 40%",
+                "Plant duration is 12 seconds",
+                "[Poison|Poisoning] the plant causes it to deal additional [Chaos] Damage per second equal to 61% of [Poison] Damage per second",
+                "50% more area of effect when [Plant|Overgrown]"
+              ],
+              "skillName": "Vines"
+            }
+          ]
+        }
+      ],
+      "modifiers": {},
+      "socketedItems": []
+    },
+    {
+      "name": "",
+      "typeLine": "Gas Arrow",
+      "baseType": "Gas Arrow",
+      "ilvl": 0,
+      "identified": true,
+      "properties": [
+        {
+          "name": "[Attack], [Projectile], [AoESkill|AoE], [Fire], [Chaos], [DurationSkill|Duration], [Repeat|Repeatable]",
+          "values": [],
+          "displayMode": 0
+        },
+        {
+          "name": "Level",
+          "values": [
+            [
+              "14",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 5
+        },
+        {
+          "name": "Cost",
+          "values": [
+            [
+              "38 Mana",
+              0
+            ]
+          ],
+          "displayMode": 0
+        },
+        {
+          "name": "Attack Damage",
+          "values": [
+            [
+              "70%",
+              0
+            ]
+          ],
+          "displayMode": 0
+        }
+      ],
+      "requirements": [
+        {
+          "name": "Level",
+          "values": [
+            [
+              "58",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 62
+        },
+        {
+          "name": "[Dexterity|Dex]",
+          "values": [
+            [
+              "103",
+              0
+            ]
+          ],
+          "displayMode": 1,
+          "type": 64
+        }
+      ],
+      "weaponRequirements": [
+        {
+          "name": "",
+          "values": [
+            [
+              "[Bow]",
+              0
+            ]
+          ],
+          "displayMode": 0,
+          "type": 96
+        }
+      ],
+      "sockets": [
+        {
+          "group": 0,
+          "type": "gem"
+        },
+        {
+          "group": 1,
+          "type": "gem"
+        }
+      ],
+      "gemSockets": [
+        "W",
+        "W"
+      ],
+      "inventoryId": "SkillSlots",
+      "x": 0,
+      "y": 0,
+      "support": false,
+      "secDescrText": "Fire a noxious arrow at the ground, creating a cloud of flammable gas that inflicts [NecroticPoison|Necrotic Poison] on enemies within it. The cloud will detonate if hit by a [Detonator] Skill, creating a fiery blast.",
+      "descrText": "Skills can be managed in the Skills Panel.",
+      "gemTabs": [
+        {
+          "name": "Arrow",
+          "pages": [
+            {
+              "stats": [
+                "Impact radius is 1.8 metres"
+              ],
+              "skillName": "Arrow"
+            },
+            {
+              "properties": [
+                {
+                  "name": "Attack Damage",
+                  "values": [
+                    [
+                      "457%",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "stats": [
+                "Inflicts [NecroticPoison|Necrotic Poison] on targets within the cloud as though [Hit|Hitting] them",
+                "Gains +20% more Radius per second, up to a maximum of +80%",
+                "Cloud duration is 4 seconds",
+                "Cloud radius is 1.8 metres"
+              ],
+              "skillName": "Gas Cloud"
+            },
+            {
+              "properties": [
+                {
+                  "name": "Attack Damage",
+                  "values": [
+                    [
+                      "514%",
+                      0
+                    ]
+                  ],
+                  "displayMode": 0
+                }
+              ],
+              "stats": [
+                "[Conversion|Converts] 100% of [Physical|Physical] damage to [Fire|Fire] damage"
+              ],
+              "skillName": "Explosion"
+            }
+          ]
+        }
+      ],
+      "modifiers": {},
+      "socketedItems": [
+        {
+          "name": "",
+          "typeLine": "Persistent Ground II",
+          "baseType": "Persistent Ground II",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Persistent Ground",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Strength|Str]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 63
+            }
+          ],
+          "socket": 0,
+          "support": true,
+          "iconTierText": "II",
+          "secDescrText": "Supports Skills which create Ground Surfaces, causing created Surfaces to last much longer and only end when their duration expires.",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "50% increased duration of Ground Surfaces created by Supported Skills",
+                    "Ground Surfaces created by Supported Skills cannot be destroyed except by expiring"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        },
+        {
+          "name": "",
+          "typeLine": "Deadly Poison II",
+          "baseType": "Deadly Poison II",
+          "ilvl": 0,
+          "identified": true,
+          "properties": [
+            {
+              "name": "[SupportGem|Support], [Chaos]",
+              "values": [],
+              "displayMode": 0
+            },
+            {
+              "name": "[SupportGemCategory|Category]",
+              "values": [
+                [
+                  "Deadly Poison",
+                  0
+                ]
+              ],
+              "displayMode": 0
+            }
+          ],
+          "supportGemRequirements": [
+            {
+              "name": "+5 [Dexterity|Dex]",
+              "values": [
+                [
+                  "(5)",
+                  0
+                ]
+              ],
+              "displayMode": 0,
+              "type": 64
+            }
+          ],
+          "socket": 1,
+          "support": true,
+          "iconTierText": "II",
+          "secDescrText": "Supports any Skill that [Hit|Hits], causing it to deal less damage but inflict more potent [Poison].",
+          "descrText": "Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.",
+          "gemTabs": [
+            {
+              "name": "Support",
+              "pages": [
+                {
+                  "stats": [
+                    "Supported Skills deal 30% less Damage with [Hit|Hits]",
+                    "100% more [BuffMagnitude|Magnitude] of [Poison] inflicted with Supported Skills"
+                  ],
+                  "skillName": ""
+                }
+              ]
+            }
+          ],
+          "modifiers": {},
+          "socketedItems": []
+        }
+      ]
+    }
+  ],
+  "passives": {
+    "nodes": [
+      {
+        "name": "Sustainable Practices",
+        "stats": [
+          "60% of Evasion Rating also grants Elemental Damage reduction"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 40,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Toxic Sludge",
+        "stats": [
+          "40% increased Duration of Poisons you inflict against Slowed Enemies"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 261,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Bow Accuracy Rating",
+        "stats": [
+          "10% increased Accuracy Rating with Bows"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 328,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Quiver Effect",
+        "stats": [
+          "6% increased bonuses gained from Equipped Quiver"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 1020,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Pathfinder",
+        "stats": [],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 1583,
+        "api_allocated": false,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Ailment Effect and Duration",
+        "stats": [
+          "5% increased Magnitude of Ailments you inflict",
+          "5% increased Duration of Damaging Ailments on Enemies"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 1773,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 2582,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 4083,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 5048,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 6772,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 6951,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 7855,
+        "name": "Fire Tattoo of Ngamahu",
+        "stats": [
+          "+5% to [Resistances|Fire Resistance]"
+        ],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {
+          "name": "Fire Tattoo of Ngamahu",
+          "stats": [
+            "+5% to [Resistances|Fire Resistance]"
+          ],
+          "isFree": true
+        }
+      },
+      {
+        "name": "Attack Speed",
+        "stats": [
+          "3% increased Attack Speed"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 9050,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 9654,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Skill Speed",
+        "stats": [
+          "4% increased Skill Speed"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 9798,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Intelligence",
+        "stats": [
+          "+5 to [Intelligence]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 11825,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Intelligence",
+          "stats": [
+            "+5 to [Intelligence]"
+          ],
+          "grantedIntelligence": 5
+        }
+      },
+      {
+        "name": "Ailment Chance",
+        "stats": [
+          "10% increased chance to inflict Ailments"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 11882,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Projectile Damage",
+        "stats": [
+          "10% increased Projectile Damage"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 12078,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 12253,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Quiver Effect",
+        "stats": [
+          "6% increased bonuses gained from Equipped Quiver"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 12498,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 14262,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 14267,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "id": 14354,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Poison Effect",
+        "stats": [
+          "12% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 14508,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 14658,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 14882,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Jewel Socket",
+        "stats": [],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": true,
+        "ascendancy": null,
+        "id": 15438,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Intelligence",
+        "stats": [
+          "+5 to [Intelligence]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 15671,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Intelligence",
+          "stats": [
+            "+5 to [Intelligence]"
+          ],
+          "grantedIntelligence": 5
+        }
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 15775,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 16460,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "id": 17386,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Escape Velocity",
+        "stats": [
+          "3% increased Movement Speed",
+          "30% increased Evasion Rating"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 17854,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Bow Damage",
+        "stats": [
+          "10% increased Damage with Bows"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 21112,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 22517,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 22820,
+        "name": "Kabala Clan Relic",
+        "stats": [
+          "+1 [Charm] Slot",
+          "30% increased [Charm] Charges gained"
+        ],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {
+          "name": "Kabala Clan Relic",
+          "stats": [
+            "+1 [Charm] Slot",
+            "30% increased [Charm] Charges gained"
+          ],
+          "isFree": true
+        }
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 23608,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 24401,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Relentless Pursuit",
+        "stats": [
+          "Your speed is unaffected by Slows"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 24868,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 24958,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Attack Damage and Movement Speed",
+        "stats": [
+          "2% increased Movement Speed",
+          "8% increased Attack Damage"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 25055,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Kite Runner",
+        "stats": [
+          "3% increased Movement Speed",
+          "15% increased Projectile Speed",
+          "15% increased Projectile Damage"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 26107,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 27500,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 27705,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 28050,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 28976,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Honed Instincts",
+        "stats": [
+          "8% increased Attack Speed",
+          "6% increased Area of Effect",
+          "+10 to Dexterity"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 28992,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Overwhelming Toxicity",
+        "stats": [
+          "Double the number of your Poisons that targets can be affected by at the same time",
+          "50% less Poison Duration"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 29074,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 29458,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Wrapped Quiver",
+        "stats": [
+          "20% increased bonuses gained from Equipped Quiver"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 30132,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Master Fletching",
+        "stats": [
+          "20% increased bonuses gained from Equipped Quiver"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 30341,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 30762,
+        "name": "Lightning Tattoo of Tawhoa",
+        "stats": [
+          "+5% to [Resistances|Lightning Resistance]"
+        ],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {
+          "name": "Lightning Tattoo of Tawhoa",
+          "stats": [
+            "+5% to [Resistances|Lightning Resistance]"
+          ],
+          "isFree": true
+        }
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 30808,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 32183,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 33463,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Skill Speed",
+        "stats": [
+          "4% increased Skill Speed"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 33736,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Ailment Chance and Duration",
+        "stats": [
+          "6% increased chance to inflict Ailments",
+          "6% increased Duration of Damaging Ailments on Enemies"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 33838,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Jewel Socket",
+        "stats": [],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": true,
+        "ascendancy": null,
+        "id": 33989,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 34015,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "id": 34570,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 35644,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 35696,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 35901,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Attack Damage",
+        "stats": [
+          "10% increased Attack Damage"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 36576,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Jewel Socket",
+        "stats": [],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": true,
+        "ascendancy": null,
+        "id": 36634,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Attack Damage",
+        "stats": [
+          "10% increased Attack Damage"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 37691,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 38143,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Evasion",
+        "stats": [
+          "20% increased Evasion Rating"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 39292,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Ailment Effect and Duration",
+        "stats": [
+          "5% increased Magnitude of Ailments you inflict",
+          "5% increased Duration of Damaging Ailments on Enemies"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 40918,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Intelligence",
+        "stats": [
+          "+5 to [Intelligence]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 41017,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Intelligence",
+          "stats": [
+            "+5 to [Intelligence]"
+          ],
+          "grantedIntelligence": 5
+        }
+      },
+      {
+        "name": "Maiming Strike",
+        "stats": [
+          "25% increased Attack Damage",
+          "Attacks have 25% chance to Maim on Hit"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 41580,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 41877,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Ailment Chance",
+        "stats": [
+          "10% increased chance to inflict Ailments"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 42460,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Low Tolerance",
+        "stats": [
+          "60% increased Magnitude of Poison you inflict on targets that are not Poisoned"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 42959,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Crippling Toxins",
+        "stats": [
+          "25% chance for Attacks to Maim on Hit against Poisoned Enemies",
+          "25% increased Magnitude of Poison you inflict"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 43677,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 43746,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "Faster Poison",
+        "stats": [
+          "Poisons you inflict deal Damage 5% faster"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 45193,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Poison Duration",
+        "stats": [
+          "8% increased Poison Duration"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 45304,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Intense Dose",
+        "stats": [
+          "20% increased chance to inflict Ailments",
+          "15% increased Duration of Damaging Ailments on Enemies"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 46182,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 46213,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 48116,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "id": 48343,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 48773,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "id": 49123,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "id": 49308,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 49996,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "name": "RANGER",
+        "stats": [],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 50459,
+        "api_allocated": false,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Wasting",
+        "stats": [
+          "15% increased Duration of Damaging Ailments on Enemies",
+          "30% increased Damage with Hits against Enemies affected by Ailments"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 51213,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Projectile Damage",
+        "stats": [
+          "10% increased Projectile Damage"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 52361,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 52660,
+        "name": "Venom Draught of Clarity",
+        "stats": [
+          "25% increased Mana Regeneration Rate"
+        ],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {
+          "name": "Venom Draught of Clarity",
+          "stats": [
+            "25% increased Mana Regeneration Rate"
+          ],
+          "isFree": true
+        }
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 53595,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Projectile Damage",
+        "stats": [
+          "10% increased Projectile Damage"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 53771,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Quiver Effect",
+        "stats": [
+          "6% increased bonuses gained from Equipped Quiver"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 54631,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Dexterity",
+        "stats": [
+          "+5 to [Dexterity]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 54984,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Dexterity",
+          "stats": [
+            "+5 to [Dexterity]"
+          ],
+          "grantedDexterity": 5
+        }
+      },
+      {
+        "id": 55625,
+        "name": "未解析",
+        "stats": [],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {}
+      },
+      {
+        "name": "Killer Instinct",
+        "stats": [
+          "40% increased Attack Damage while on Full Life",
+          "60% increased Attack Damage while on Low Life"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 56453,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Projectile Damage",
+        "stats": [
+          "10% increased Attack Damage"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 56651,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 59644,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 60505,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Jewel Socket",
+        "stats": [],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": true,
+        "ascendancy": null,
+        "id": 60735,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Feathered Fletching",
+        "stats": [
+          "Increases and Reductions to Projectile Speed also apply to Damage with Bows"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 60764,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Poison Duration",
+        "stats": [
+          "8% increased Poison Duration"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 61119,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Quiver Effect",
+        "stats": [
+          "6% increased bonuses gained from Equipped Quiver"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 61356,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 61559,
+        "name": "Cold Tattoo of Tasalio",
+        "stats": [
+          "+5% to [Resistances|Cold Resistance]"
+        ],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {
+          "name": "Cold Tattoo of Tasalio",
+          "stats": [
+            "+5% to [Resistances|Cold Resistance]"
+          ],
+          "isFree": true
+        }
+      },
+      {
+        "name": "Lasting Toxins",
+        "stats": [
+          "10% increased Skill Effect Duration",
+          "40% increased Poison Duration"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 61741,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 61963,
+        "name": "Kaom's Lesson",
+        "stats": [
+          "30% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]"
+        ],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {
+          "name": "Kaom's Lesson",
+          "stats": [
+            "30% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]"
+          ],
+          "isFree": true
+        }
+      },
+      {
+        "name": "Running Assault",
+        "stats": [
+          "Cannot be Heavy Stunned while Sprinting",
+          "40% less Movement Speed Penalty from using Skills while moving"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": "Pathfinder",
+        "id": 61991,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Evasion",
+        "stats": [
+          "15% increased Evasion Rating"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 62464,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Leeching Toxins",
+        "stats": [
+          "30% increased Magnitude of Poison you inflict",
+          "Recover 3% of maximum Life on Killing a Poisoned Enemy"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 63431,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Stacking Toxins",
+        "stats": [
+          "Targets can be affected by +1 of your Poisons at the same time",
+          "20% reduced Magnitude of Poison you inflict"
+        ],
+        "notable": true,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 63759,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Strength",
+        "stats": [
+          "+5 to [Strength]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 63888,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Strength",
+          "stats": [
+            "+5 to [Strength]"
+          ],
+          "grantedStrength": 5
+        }
+      },
+      {
+        "name": "Poison Damage",
+        "stats": [
+          "10% increased Magnitude of Poison you inflict"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 64325,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "name": "Ailment Chance and Duration",
+        "stats": [
+          "6% increased chance to inflict Ailments",
+          "6% increased Duration of Damaging Ailments on Enemies"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 64747,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {}
+      },
+      {
+        "id": 64768,
+        "name": "Goddess of Justice",
+        "stats": [
+          "30% increased Life Recovery from [Flask|Flasks]"
+        ],
+        "api_allocated": true,
+        "pob_allocated": false,
+        "override": {
+          "name": "Goddess of Justice",
+          "stats": [
+            "30% increased Life Recovery from [Flask|Flasks]"
+          ],
+          "isFree": true
+        }
+      },
+      {
+        "name": "Intelligence",
+        "stats": [
+          "+5 to [Intelligence]"
+        ],
+        "notable": false,
+        "keystone": false,
+        "jewel_socket": false,
+        "ascendancy": null,
+        "id": 65009,
+        "api_allocated": true,
+        "pob_allocated": true,
+        "override": {
+          "name": "Intelligence",
+          "stats": [
+            "+5 to [Intelligence]"
+          ],
+          "grantedIntelligence": 5
+        }
+      }
+    ],
+    "api_count": 112,
+    "pob_count": 98,
+    "api_only_ids": [
+      7855,
+      9654,
+      14354,
+      17386,
+      22820,
+      30762,
+      34570,
+      46213,
+      48343,
+      49123,
+      49308,
+      52660,
+      55625,
+      61559,
+      61963,
+      64768
+    ],
+    "pob_only_ids": [
+      1583,
+      50459
+    ],
+    "specialisations": {},
+    "quest_stats": [
+      "63 [BrokenFace|Broken Boss Faces]"
+    ],
+    "jewel_slots": [
+      {
+        "node_id": 15438,
+        "item": [
+          "Prism of Belief",
+          "Diamond"
+        ]
+      },
+      {
+        "node_id": 33989,
+        "item": [
+          "Fulgent Curio",
+          "Time-Lost Sapphire"
+        ]
+      },
+      {
+        "node_id": 36634,
+        "item": [
+          "Fulgent Star",
+          "Emerald"
+        ]
+      },
+      {
+        "node_id": 60735,
+        "item": [
+          "Heart of the Well",
+          "Diamond"
+        ]
+      }
+    ],
+    "jewel_data": {
+      "2": {
+        "type": "JewelRadiusInt",
+        "radius": 840
+      },
+      "1": {
+        "type": "JewelDex"
+      },
+      "4": {
+        "type": "JewelDiamond"
+      },
+      "53": {
+        "type": "JewelDiamond"
+      }
+    }
+  },
+  "limitations": {
+    "missing_pob_skills": [
+      "Blazing Vortex"
+    ],
+    "missing_pob_supports": [
+      {
+        "skill": "Wind Dancer",
+        "support": "Surprise Attack"
+      }
+    ],
+    "pob_stats_are_modelled": true,
+    "quest_rewards_configuration_may_be_incomplete": true
+  }
+}
