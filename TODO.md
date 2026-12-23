@@ -9,9 +9,10 @@
 - [~] 收集 2024 年起**所有**官方更新公告，每次更新獨立成檔，檔名規則見 [官方資料說明](research/official/README.md)，逐筆補入 [歷史索引](research/official/CHANGELOG.md)（進行：Codex，2026-12-09）
   - GGG 舊論壇 Patch Notes 版區已盤點 278 篇，見 [來源索引](research/official/SOURCE-INDEX.md)。依缺漏逐篇核對正文與摘要，並盤點其他官方公告版區及新論壇。
   - 較舊的待查證 URL 與公司網路受阻紀錄留在 [Claude Code 前次交接](sessions/2026/12/2026-12-09_0945_claude-code_official-updates-blocked.md)。
-- [ ] 核對 `1.0.0` 遊戲版本實際上線，確認後更新 [版本索引](research/official/VERSION.md)（新增：2026-12-09）
 
 ## P1 — 高優先
+
+- [ ] 複驗 1.0.1 瘟疫之捷散播、冰噴耗魔、陷阱、戒指詞綴、碑牌減效及深淵選項；新版寶石與 PoB 天賦資料待確認（新增：2026-12-24；相關：[前後對照](research/analysis/mechanics/1.0.1_2026-12-24_patch-comparison.md)）。
 
 - [ ] 核對 Nicksunny 角色快照與遊戲面板的抗性、精魂、劇情獎勵、PoB 未匯入技能及未解析天賦節點（新增：2026-12-21；相關：[角色快照](research/experiments/character-snapshots/Nicksunny/README.md)）。
 - [ ] 1.0.0 正式上線後，核對新條目繁中名稱、未公布的數值、舊裝轉換與實際技能表現，回寫四份改版對照（新增：2026-12-09）
@@ -30,6 +31,7 @@
 
 ## 最近完成
 
+- [x] 確認正式版已上線，更新至 [1.0.1 版本索引](research/official/VERSION.md)（完成：2026-12-24，Codex）。
 - [x] 專案初始化（完成：2026-12-09，Claude Code）
 - [x] Mac 工作區接上 `origin/main` 並核對 [ChatGPT 規劃原文](sessions/chatgpt-initial-planning.md)（完成：2026-12-09，Codex）
 - [x] 從 GGG 官方來源核對現行版本及最新已收錄的 Hotfix、Restart 和 `1.0.0` 預告，更新 [版本索引](research/official/VERSION.md)（完成：2026-12-09，Codex）

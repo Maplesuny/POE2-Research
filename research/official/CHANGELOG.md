@@ -5,6 +5,7 @@
 
 | 官方發布日期 | 遊戲版本 | 類型 | 發布狀態 | 文件 | 官方來源 |
 |---|---|---|---|---|---|
+| 2026-12-24 | 1.0.1 | patch-notes | 已上線 | [1.0.1 更新摘要](patch-notes/1.0.1_2026-12-24_patch-notes.md) | [GGG 公告](https://pathofexile2.com/community/post/24252) |
 | 2026-12-18 | 1.0.0c | hotfix | 已發布 | [1.0.0c Hotfix 5](hotfixes/1.0.0c_2026-12-18_hotfix-5.md) | [GGG 公告](https://pathofexile2.com/community/post/15409) |
 | 2026-12-18 | 1.0.0c | hotfix | 已發布 | [1.0.0c Hotfix 4](hotfixes/1.0.0c_2026-12-18_hotfix-4.md) | [GGG 公告](https://pathofexile2.com/community/post/15301) |
 | 2026-12-17 | 1.0.0c | hotfix | 已發布 | [1.0.0c Hotfix 3](hotfixes/1.0.0c_2026-12-17_hotfix-3.md) | [GGG 公告](https://pathofexile2.com/community/post/13854) |
@@ -36,6 +37,8 @@
 | 2024-11-22 | 0.1.0 | announcement | 已發布 | [Path of Exile 2 Early Access FAQ](announcements/0.1.0_2024-11-22_early-access-faq.md) | [GGG 原文](https://www.pathofexile.com/forum/view-thread/3587981) |
 
 ## 前後對照入口
+
+- [1.0.1 追獵者、技能、裝備與終局比較](../analysis/mechanics/1.0.1_2026-12-24_patch-comparison.md)
 
 - [1.0.0 正式版與四份詳細對照](patch-notes/1.0.0_2026-12-08_full-release.md)
 - [0.1.0e／0.1.1](../analysis/endgame/0.1.1_map-skill-item-comparison.md) · [0.2.0／0.3.0](../analysis/mechanics/0.2.0-and-0.3.0_launch-comparison.md) · [0.2.1／0.3.1](../analysis/mechanics/0.2.1-and-0.3.1_patch-comparison.md) · [0.4.0](../analysis/mechanics/0.4.0_version-comparison.md)

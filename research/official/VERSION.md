@@ -5,12 +5,12 @@
 
 | 項目 | 內容 | 官方來源 |
 |---|---|---|
-| 已確認的目前上線版本 | 1.0.0c（Hotfix 1 官方公告明確指出此版本已引入實例崩潰；各熱修的確切部署時間待確認） | [GGG Hotfix 1](https://pathofexile2.com/community/post/13080) |
+| 已確認的目前上線版本 | 1.0.1（12/24 06:02 官方角色回應確認） | [1.0.1 摘要](patch-notes/1.0.1_2026-12-24_patch-notes.md) · [GGG 公告](https://pathofexile2.com/community/post/24252) |
 | 最近一篇標題為 Hotfix 的官方修正 | 1.0.0c Hotfix 5 | [摘要](hotfixes/1.0.0c_2026-12-18_hotfix-5.md) · [GGG 公告](https://pathofexile2.com/community/post/15409) |
-| 最新已收錄的官方公告 | 1.0.0c Patch Notes（生效時間待核對） | [更新摘要](patch-notes/1.0.0c_2026-12-17_patch-notes.md) · [GGG 公告](https://pathofexile2.com/jp/community/post/12865) |
-| 已發布的下一版 Patch Notes | 1.0.0 官方正文已有擴充摘要與四份逐項前後對照 | [版本內容摘要](patch-notes/1.0.0_2026-12-08_full-release.md) · [GGG 正文](https://pathofexile2.com/community/post/683) |
-| 下一版上線狀態 | 1.0.0 Full Release，預定 2026-12-11（PST），精確時刻尚未查證 | [轉址公告摘要](announcements/1.0.0_2026-12-08_full-release-patch-notes.md) · [GGG 上線日期](https://www.pathofexile.com/forum/view-thread/4022317) |
-| 最後查詢時間 | 2026-12-19 06:11（Asia/Taipei） | [GGG Hotfix 5](https://pathofexile2.com/community/post/15409) |
+| 最新已收錄的官方公告 | 1.0.1 Patch Notes | [更新摘要](patch-notes/1.0.1_2026-12-24_patch-notes.md) · [GGG 公告](https://pathofexile2.com/community/post/24252) |
+| 已發布的下一版 Patch Notes | 尚未查證有更晚版本 | — |
+| 下一版上線狀態 | 尚未查證有更晚版本 | — |
+| 最後查詢時間 | 2026-12-24 06:15（Asia/Taipei） | [GGG 1.0.1 公告](https://pathofexile2.com/community/post/24252) |
 | 查詢者（Agent / 使用者） | Codex | — |
 
 ## 更新方式
