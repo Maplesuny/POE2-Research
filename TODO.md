@@ -39,3 +39,5 @@
 - [x] 擴寫 1.0.0 官方摘要及四份逐項對照，並回補搶先體驗主要版次與數字小版的代表性比較（完成：2026-12-09，Codex；相關：[版本比較入口](research/official/CHANGELOG.md#前後對照入口)）
 
 - [ ] 用實際底材驗證 1.0 預兆和褻瀆的候選詞，記錄成本（新增：2026-12-15；相關：[製裝流程](research/analysis/crafting/1.0.0_crafting-workflows.md)）
+
+- [ ] 2026-12-27 補舊製裝對話、核對影片完整詞條與失敗分支，記錄 T15 腐化、召喚和碑牌對照樣本。見[研究索引](research/analysis/README.md)。

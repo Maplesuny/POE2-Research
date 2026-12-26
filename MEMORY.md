@@ -34,3 +34,5 @@
 |---|---|---|---|
 | 目前遊戲版本 | [research/official/VERSION.md](research/official/VERSION.md) | 依版本索引 | 已依 GGG 查證 |
 | 官方更新索引 | [research/official/CHANGELOG.md](research/official/CHANGELOG.md) | 依各條目 | 持續收錄 |
+
+長期分題追蹤[換界石、戰爭地圖、碑牌和製裝](research/analysis/README.md)，製裝持續補案例，優先核對 Fubgun 與惡魔貓。

@@ -2,7 +2,7 @@
 
 | 項目 | 內容 |
 |---|---|
-| 最新更新日期 | 2026-12-24 06:15（Asia/Taipei） |
+| 最新更新日期 | 2026-12-27 02:32（Asia/Taipei） |
 | 最近一次使用的 AI Agent | Codex（Windows 桌面版） |
 | 目前遊戲版本 | `1.0.1`（官方角色回應已確認）。見 [版本索引](research/official/VERSION.md) |
 
@@ -37,3 +37,5 @@
 2. 從家用 Windows 整理一份可分享的 POE2 Build 及其 PoB 版本，作為 Mac 解碼與日後 Headless 對照的樣本。
 
 - 製裝案例、工藝流程與通貨速查已收錄於 [製裝研究](research/analysis/crafting/1.0.0_crafting-research.md)。（2026-12-15）
+
+2026-12-27 · [四題筆記](research/analysis/README.md)已建立，依 Lv84 快照整理，尚未實測。
