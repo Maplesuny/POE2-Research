@@ -6,11 +6,11 @@
 | 項目 | 內容 | 官方來源 |
 |---|---|---|
 | 已確認的目前上線版本 | 1.0.1（12/24 06:02 官方角色回應確認） | [1.0.1 摘要](patch-notes/1.0.1_2026-12-24_patch-notes.md) · [GGG 公告](https://pathofexile2.com/community/post/24252) |
-| 最近一篇標題為 Hotfix 的官方修正 | 1.0.0c Hotfix 5 | [摘要](hotfixes/1.0.0c_2026-12-18_hotfix-5.md) · [GGG 公告](https://pathofexile2.com/community/post/15409) |
-| 最新已收錄的官方公告 | 1.0.1 Patch Notes | [更新摘要](patch-notes/1.0.1_2026-12-24_patch-notes.md) · [GGG 公告](https://pathofexile2.com/community/post/24252) |
+| 最近一篇標題為 Hotfix 的官方修正 | 1.0.1 Hotfix 5 | [摘要](hotfixes/1.0.1_2026-12-25_hotfix-5.md) · [GGG 公告](https://pathofexile2.com/community/post/26966) |
+| 最新已收錄的官方公告 | 1.0.1 Hotfix 5 | [摘要](hotfixes/1.0.1_2026-12-25_hotfix-5.md) · [GGG 公告](https://pathofexile2.com/community/post/26966) |
 | 已發布的下一版 Patch Notes | 尚未查證有更晚版本 | — |
 | 下一版上線狀態 | 尚未查證有更晚版本 | — |
-| 最後查詢時間 | 2026-12-24 06:15（Asia/Taipei） | [GGG 1.0.1 公告](https://pathofexile2.com/community/post/24252) |
+| 最後查詢時間 | 2026-12-27（Asia/Taipei） | [摘要](hotfixes/1.0.1_2026-12-25_hotfix-5.md) · [GGG 公告](https://pathofexile2.com/community/post/26966) |
 | 查詢者（Agent / 使用者） | Codex | — |
 
 ## 更新方式

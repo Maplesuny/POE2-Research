@@ -8,6 +8,8 @@
 
 ## 目前正在進行的研究
 
+- 2026-12-27 已核對 [1.0.1 五次熱修](research/analysis/mechanics/1.0.1_hotfixes-1-5.md)，待實測連鎖箭與指揮官。
+
 - 收集 2024 年起的官方更新。MacBook 已接續 GGG 官方來源，首批資料見 [官方更新歷史索引](research/official/CHANGELOG.md)。已收錄截圖所列各主要版本的官方來源摘要，其他小版、Hotfix 與公告仍待分批回補。
 
 - GGG 舊版 Patch Notes 版區已完成 50 頁盤點，定位 278 篇官方原文，其中 21 篇已寫成摘要，257 篇仍待摘要。另有開服 FAQ 和 1.0.0 新論壇正文。見 [來源索引](research/official/SOURCE-INDEX.md)。
