@@ -1,0 +1,133 @@
+name: Sync zh-TW
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mirror-main-to-zh-tw
+  cancel-in-progress: false
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: 只轉換目錄名稱並保留原始 Git 物件
+        shell: python
+        run: |
+          import os
+          import subprocess as sp
+          import unicodedata
+
+          # 以 main 的完整相對目錄為鍵，只填該層的中文名稱。
+          names = {
+              "research": "研究",
+              "research/official": "官方資訊",
+              "research/official/patch-notes": "版本更新紀錄",
+              "research/official/hotfixes": "即時修正",
+              "research/official/announcements": "公告",
+              "research/official/developer-updates": "開發者動態",
+              "research/community": "社群資料",
+              "research/community/youtube": "YouTube 影片",
+              "research/community/reddit": "Reddit 討論",
+              "research/community/forums": "論壇",
+              "research/community/third-party": "第三方資料",
+              "research/analysis": "研究分析",
+              "research/analysis/builds": "流派",
+              "research/analysis/classes": "職業與昇華",
+              "research/analysis/skills": "技能",
+              "research/analysis/passive-tree": "天賦樹",
+              "research/analysis/equipment": "裝備與詞綴",
+              "research/analysis/crafting": "裝備製作",
+              "research/analysis/currency": "通貨",
+              "research/analysis/trading": "市場交易",
+              "research/analysis/mechanics": "遊戲機制",
+              "research/analysis/endgame": "終局輿圖",
+              "research/analysis/farming": "刷圖策略",
+              "research/analysis/bosses": "首領攻略",
+              "research/experiments": "個人實測",
+              "research/experiments/damage": "傷害",
+              "research/experiments/equipment": "裝備",
+              "research/experiments/mechanics": "遊戲機制",
+              "research/experiments/character-snapshots": "角色快照",
+              "data": "資料", "data/raw": "原始資料",
+              "data/processed": "整理後資料", "data/reference": "參考資料",
+              "tools": "工具", "scripts": "腳本", "reports": "研究報告",
+              "sessions": "交接紀錄", "templates": "文件範本",
+              "assets": "素材", "assets/images": "圖片", "assets/screenshots": "截圖",
+          }
+
+          def git(*args, data=None):
+              return sp.check_output(["git", *args], input=data)
+
+          def value(*args, data=None):
+              return git(*args, data=data).decode().strip()
+
+          def translate(tree, prefix=""):
+              rows, used = [], set()
+              for row in git("ls-tree", "-z", tree).split(b"\0"):
+                  if not row:
+                      continue
+                  meta, raw = row.split(b"\t", 1)
+                  mode, kind, oid = meta.decode().split()
+                  name = raw.decode()
+                  path = prefix + name
+                  if kind == "tree" and name.startswith("."):
+                      print("保留整個隱藏目錄", repr(path))
+                  elif kind == "tree":
+                      oid = translate(oid, path + "/")
+                      if path not in names:
+                          print("保留原名", repr(path))
+                      name = names.get(path, name)
+                      if not name or name.startswith(".") or "/" in name or "\\" in name:
+                          raise SystemExit("無效目錄名稱 " + repr(name))
+                  key = unicodedata.normalize("NFC", name).casefold()
+                  if key in used:
+                      raise SystemExit("路徑重名，停止同步 " + repr(path))
+                  used.add(key)
+                  rows.append(f"{mode} {kind} {oid}\t{name}\0".encode())
+              return value("mktree", "-z", "--missing", data=b"".join(rows))
+
+          source = value("rev-parse", "HEAD")
+          dest = "refs/heads/zh-TW"
+          bot = "github-actions[bot]"
+          email = "41898282+github-actions[bot]@users.noreply.github.com"
+          marker = "chore(sync): 同步主分支至繁體中文分支，來源提交 "
+
+          def remote_head(ref):
+              result = value("ls-remote", "--heads", "origin", ref)
+              return result.split()[0] if result else None
+
+          tree = translate(source)
+          old = remote_head(dest)
+          parents = ["-p", source]
+          if old:
+              # 同時檢查作者、提交者、完整訊息及來源父提交。
+              info = value("show", "-s", "--format=%an%n%ae%n%cn%n%ce%n%P%n%B", old).splitlines()
+              previous = info[4].split()
+              if (info[:4] != [bot, email, bot, email]
+                      or len(previous) not in (1, 2)
+                      or info[5:] != [marker + previous[-1]]):
+                  raise SystemExit("zh-TW 有非同步程式建立的提交，請人工檢查")
+              git("merge-base", "--is-ancestor", previous[-1], source)
+              if value("rev-parse", old + "^{tree}") == tree:
+                  print("內容已同步")
+                  raise SystemExit(0)
+              parents = ["-p", old, "-p", source]
+
+          if remote_head("refs/heads/main") != source:
+              print("main 已更新，交由下一次執行")
+              raise SystemExit(0)
+          if remote_head(dest) != old:
+              raise SystemExit("zh-TW 在同步期間變更，停止推送")
+          for role in ("AUTHOR", "COMMITTER"):
+              os.environ[f"GIT_{role}_NAME"] = bot
+              os.environ[f"GIT_{role}_EMAIL"] = email
+          commit = value("commit-tree", tree, *parents, "-m", marker + source)
+          sp.run(["git", "push", "origin", commit + ":" + dest], check=True)
