@@ -5,6 +5,7 @@
 
 | 官方發布日期 | 遊戲版本 | 類型 | 發布狀態 | 文件 | 官方來源 |
 |---|---|---|---|---|---|
+| 2026-12-30 | 1.0.1 | hotfix | 已發布 | [1.0.1 Hotfix 8](hotfixes/1.0.1_2026-12-30_hotfix-8.md) | [GGG 公告](https://pathofexile2.com/community/post/35082) |
 | 2026-12-29 | 1.0.1 | hotfix | 已發布 | [1.0.1 Hotfix 7](hotfixes/1.0.1_2026-12-29_hotfix-7.md) | [GGG 公告](https://pathofexile2.com/community/post/33665) |
 | 2026-12-29 | 1.0.1 | hotfix | 已發布 | [1.0.1 Hotfix 6](hotfixes/1.0.1_2026-12-29_hotfix-6.md) | [GGG 公告](https://pathofexile2.com/community/post/33477) |
 | 2026-12-25 | 1.0.1 | hotfix | 已發布 | [1.0.1 Hotfix 5](hotfixes/1.0.1_2026-12-25_hotfix-5.md) | [GGG 公告](https://pathofexile2.com/community/post/26966) |
